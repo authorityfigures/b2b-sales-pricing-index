@@ -1,0 +1,184 @@
+{
+  "title": "2026 B2B Sales & GTM Software Pricing Open Dataset",
+  "maintained_by": "bravabase.ai",
+  "license": "CC-BY-4.0",
+  "updated_at": "2026-12-08",
+  "study_url": "https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026",
+  "interactive_index_url": "https://bravabase.ai/tools/sales-tool-pricing-index/",
+  "stack_calculator_url": "https://bravabase.ai/tools/outbound-stack-cost-calculator/",
+  "audit_window": {
+    "start": "2026-11-12",
+    "end": "2026-12-08",
+    "daily_snapshots_analyzed": 15,
+    "observed_price_change_events": 26
+  },
+  "headline_metrics": {
+    "vendors_tracked": 73,
+    "usd_priced_vendors": 56,
+    "usd_entry_range_monthly_equiv": {
+      "min_usd": 8.25,
+      "max_usd": 3333.33
+    },
+    "quote_wall": {
+      "quote_only_count": 11,
+      "quote_only_rate_pct": 15.1,
+      "quote_only_vendors": [
+        "Cognism",
+        "SalesIntel",
+        "Seamless.AI",
+        "ZoomInfo",
+        "Outreach",
+        "Qualified",
+        "6sense",
+        "Bombora",
+        "Dialpad",
+        "Donna",
+        "Gong"
+      ]
+    },
+    "monthly_tax": {
+      "sample_size_usd_dual_billed": 42,
+      "median_markup_pct": 25.4,
+      "mean_markup_pct": 34.3,
+      "median_annual_discount_pct": 20.3,
+      "lowest_markup": {
+        "vendor": "Lavender",
+        "markup_pct": 7.4
+      },
+      "highest_markup": {
+        "vendor": "RocketReach",
+        "markup_pct": 107.5
+      }
+    },
+    "unit_cost_spread": {
+      "sample_size_tools": 13,
+      "verified_email_spread_multiplier": 24,
+      "verified_email_monthly_usd": {
+        "min": 0.025,
+        "min_vendor": "Hunter (Starter)",
+        "second_lowest": 0.026,
+        "second_lowest_vendor": "Apollo (Basic)",
+        "max": 0.582,
+        "max_vendor": "UpLead (Essentials)"
+      },
+      "direct_dial_monthly_usd": {
+        "min": 0.05,
+        "min_vendor": "Lead411 (Spark)",
+        "apollo_basic_8cr": 0.21,
+        "lusha_starter_5cr": 0.62,
+        "kaspr_starter": 0.65,
+        "max_base_plan": 1.98,
+        "max_base_plan_vendor": "bravabase (base plan AI credits; $0.39 on $39/1,000 non-expiring top-ups)"
+      }
+    },
+    "worked_outbound_stacks_annual_usd": {
+      "classic_4_tool_plus_sales_nav": {
+        "components": "Apollo Basic + Clay Launch + HeyReach Growth + Instantly + Sales Navigator Core",
+        "reps_1_annual": 4882,
+        "reps_1_monthly_annualized": 5952,
+        "reps_5_annual": 15162,
+        "reps_5_monthly_annualized": 19343,
+        "reps_25_annual": 58888,
+        "reps_25_monthly_annualized": 76701
+      },
+      "scaling_5_tool_stack": {
+        "components": "Apollo Pro + Clay Launch/Growth + HeyReach Growth + Instantly + Sales Navigator Core",
+        "reps_1_annual": 5242,
+        "reps_1_monthly_annualized": 6360,
+        "reps_5_annual": 20310,
+        "reps_5_monthly_annualized": 25103,
+        "reps_25_annual": 71236,
+        "reps_25_monthly_annualized": 90621
+      },
+      "classic_4_tool_no_sales_nav": {
+        "components": "Apollo Basic + Clay Launch + HeyReach Growth + Instantly",
+        "reps_1_annual": 3802,
+        "reps_1_monthly_annualized": 4512,
+        "reps_5_annual": 9763,
+        "reps_5_monthly_annualized": 12144,
+        "reps_25_annual": 31891,
+        "reps_25_monthly_annualized": 40704
+      },
+      "workspace_priced_email_stack": {
+        "components": "Clay Launch + Instantly (Growth/Hypergrowth, unlimited seats, email only)",
+        "reps_1_annual": 2455,
+        "reps_5_annual": 3031,
+        "reps_25_annual": 3031
+      },
+      "consolidated_bravabase": {
+        "components": "bravabase (1st sender $79/$99 + extra senders $59/$69, 3 BYO mailboxes/sender, unlimited free seats)",
+        "reps_1_annual": 948,
+        "reps_1_monthly_annualized": 1188,
+        "reps_5_annual": 3780,
+        "reps_5_monthly_annualized": 4500,
+        "reps_25_annual": 17940,
+        "reps_25_monthly_annualized": 21060
+      }
+    }
+  },
+  "categories": {
+    "Buying Signals, Intent & Visitor ID": {
+      "vendors_audited": 6,
+      "quote_only_count": 2,
+      "quote_only_pct": 33.3,
+      "usd_priced_count": 4,
+      "median_lowest_entry_usd": 1666.67,
+      "min_entry_usd": 79,
+      "max_entry_usd": 3333.33
+    },
+    "Contact Databases & Enrichment": {
+      "vendors_audited": 14,
+      "quote_only_count": 4,
+      "quote_only_pct": 28.6,
+      "usd_priced_count": 10,
+      "median_lowest_entry_usd": 39.04,
+      "min_entry_usd": 9,
+      "max_entry_usd": 74
+    },
+    "AI SDRs & AI Sales Agents": {
+      "vendors_audited": 8,
+      "quote_only_count": 1,
+      "quote_only_pct": 12.5,
+      "usd_priced_count": 6,
+      "median_lowest_entry_usd": 375,
+      "min_entry_usd": 79,
+      "max_entry_usd": 3000
+    },
+    "Cold Email & Sales Engagement": {
+      "vendors_audited": 9,
+      "quote_only_count": 1,
+      "quote_only_pct": 11.1,
+      "usd_priced_count": 8,
+      "median_lowest_entry_usd": 33,
+      "min_entry_usd": 25,
+      "max_entry_usd": 55
+    },
+    "LinkedIn Outreach & Automation": {
+      "vendors_audited": 10,
+      "quote_only_count": 0,
+      "quote_only_pct": 0,
+      "usd_priced_count": 9,
+      "median_lowest_entry_usd": 59,
+      "min_entry_usd": 8.25,
+      "max_entry_usd": 100
+    },
+    "Workflow, Scraping & Orchestration": {
+      "vendors_audited": 6,
+      "quote_only_count": 0,
+      "quote_only_pct": 0,
+      "usd_priced_count": 5,
+      "median_lowest_entry_usd": 29.99,
+      "min_entry_usd": 17.1,
+      "max_entry_usd": 167
+    },
+    "CRM, Meeting & GTM Assistants": {
+      "vendors_audited": 20,
+      "quote_only_count": 3,
+      "quote_only_pct": 15,
+      "usd_priced_count": 14,
+      "median_lowest_entry_usd": null,
+      "min_entry_usd": 10,
+      "max_entry_usd": 89.99
+    }
+  }
+}

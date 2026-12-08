@@ -1,0 +1,563 @@
+[
+  {
+    "date": "2026-11-19",
+    "vendor": "Dux-Soup",
+    "pricing_url": "https://www.dux-soup.com/pricing",
+    "changes": {
+      "added": [
+        "$49",
+        "$56"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Dux-Soup: €36, $55, $41.25, €49 and 2 more still shown; $49, $56 new"
+    },
+    "note": "Black Friday promotional pricing ($49, $56) surfaced on Dux-Soup STACKED pricing page."
+  },
+  {
+    "date": "2026-11-20",
+    "vendor": "HeyReach",
+    "pricing_url": "https://www.heyreach.io/pricing",
+    "changes": {
+      "added": [
+        "$33"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "HeyReach: $79, $999, $2,999, $500 and 26 more still shown; $33 new"
+    },
+    "note": "Black Friday teaser price ($33) surfaced ahead of HeyReach BFCM campaign launch."
+  },
+  {
+    "date": "2026-11-20",
+    "vendor": "AuthoredUp",
+    "pricing_url": "https://authoredup.com/pricing",
+    "changes": {
+      "added": [
+        "$15",
+        "$44.85",
+        "$12.47",
+        "$149.63",
+        "$89.77",
+        "$37.38",
+        "$28.03",
+        "$336.38",
+        "$89.7"
+      ],
+      "removed": [
+        "$12.46",
+        "$14.95",
+        "$149.5",
+        "$199.5"
+      ],
+      "units_added": [
+        "/mo",
+        "billed monthly"
+      ],
+      "units_removed": [
+        "/yr",
+        "per month"
+      ],
+      "raw_summary": "AuthoredUp: $19.95, $16.63 still shown; $12.46, $14.95, $149.5, $199.5 gone; $15, $44.85, $12.47, $149.63, $89.77, $37.38, $28.03, $336.38, $89.7 new; units gone: /yr, per month; units new: /mo, billed monthly"
+    },
+    "note": "Black Friday annual discount rates ($12.47, $28.03, $89.77, $149.63, $336.38) went live."
+  },
+  {
+    "date": "2026-11-20",
+    "vendor": "Saleshandy",
+    "pricing_url": "https://www.saleshandy.com/pricing/",
+    "changes": {
+      "added": [
+        "$26.52",
+        "$318.24",
+        "$59.28",
+        "$711.36",
+        "$116.22",
+        "$1,394.64"
+      ],
+      "removed": [
+        "$34",
+        "$76",
+        "$149",
+        "$408",
+        "$912",
+        "$1,788"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Saleshandy: $41, $99, $189, $0 and 4 more still shown; $34, $76, $149, $408, $912, $1,788 gone; $26.52, $318.24, $59.28, $711.36, $116.22, $1,394.64 new"
+    },
+    "note": "Black Friday promo cut annual plans ~22% below standard annual list ($34/$76/$149 -> $26.52/$59.28/$116.22/mo)."
+  },
+  {
+    "date": "2026-11-23",
+    "vendor": "Fin",
+    "pricing_url": "https://fin.ai/pricing",
+    "changes": {
+      "added": [
+        "$10M",
+        "$1.99",
+        "$1,000",
+        "$150.48",
+        "$169.48",
+        "$65",
+        "$29",
+        "$49",
+        "$99"
+      ],
+      "removed": [
+        "$9.99"
+      ],
+      "units_added": [
+        "/mo",
+        "per agent",
+        "billed annually",
+        "billed monthly"
+      ],
+      "units_removed": [
+        "per user"
+      ],
+      "raw_summary": "Fin: $0.99, $19, $35, $100 and 1 more still shown; $9.99 gone; $10M, $1.99, $1,000, $150.48, $169.48, $65, $29, $49, $99 new; units gone: per user; units new: /mo, per agent, billed annually, billed monthly"
+    },
+    "note": "Pricing page refreshed with Fin Voice ($1.99/outcome), $49/mo external helpdesk minimum, $29/$35 Copilot add-on, and $99 Proactive Support Plus."
+  },
+  {
+    "date": "2026-11-23",
+    "vendor": "Bland",
+    "pricing_url": "https://www.bland.ai/pricing",
+    "changes": {
+      "added": [],
+      "removed": [
+        "$0.07",
+        "$0.11",
+        "$0.13",
+        "$0.25",
+        "$0.3"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Bland: $15, $0.14, $0, $0.05 and 3 more still shown; $0.07, $0.11, $0.13, $0.25, $0.3 gone"
+    },
+    "note": "Simplified pricing page by removing legacy per-minute tiers ($0.07, $0.11, $0.13, $0.25, $0.30)."
+  },
+  {
+    "date": "2026-11-23",
+    "vendor": "Expandi",
+    "pricing_url": "https://expandi.io/pricing/",
+    "changes": {
+      "added": [
+        "$89",
+        "$69",
+        "$59",
+        "$49",
+        "$3.1M"
+      ],
+      "removed": [
+        "$1"
+      ],
+      "units_added": [
+        "per account"
+      ],
+      "units_removed": [
+        "per month"
+      ],
+      "raw_summary": "Expandi: $99, $79 still shown; $1 gone; $89, $69, $59, $49, $3.1M new; units gone: per month; units new: per account"
+    },
+    "note": "Replaced legacy Business/Agency tiers with 5-tier per-account volume pricing: Solo ($99/$79), Studio ($89/$69), Launch ($79/$59), Growth ($69/$49), Agency+ (50+, custom)."
+  },
+  {
+    "date": "2026-11-23",
+    "vendor": "Waalaxy",
+    "pricing_url": "https://www.waalaxy.com/pricing",
+    "changes": {
+      "added": [],
+      "removed": [
+        "€24.5",
+        "€34.5"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Waalaxy: $260K, €700K, €19, €49 and 2 more still shown; €24.5, €34.5 gone"
+    },
+    "note": "Removed €24.50 and €34.50 promotional prices; standard annual cards (€19 Pro / €49 Advanced / €69 Business) retained."
+  },
+  {
+    "date": "2026-11-24",
+    "vendor": "Snov.io",
+    "pricing_url": "https://snov.io/pricing",
+    "changes": {
+      "added": [
+        "$234",
+        "$50",
+        "$594",
+        "$4,428",
+        "$221.4"
+      ],
+      "removed": [
+        "$29",
+        "$74",
+        "$117",
+        "$297"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Snov.io: $39, $20, $69, $99 and 12 more still shown; $29, $74, $117, $297 gone; $234, $50, $594, $4,428, $221.4 new"
+    },
+    "note": "Black Friday 50% off annual promo went live (code BLACKFRIDAY), temporarily replacing standard -25% annual prices ($29/$74/$117/$297)."
+  },
+  {
+    "date": "2026-11-25",
+    "vendor": "Lusha",
+    "pricing_url": "https://www.lusha.com/pricing/",
+    "changes": {
+      "added": [
+        "$49.9",
+        "$37.45",
+        "$449.1",
+        "$69.9",
+        "$52.45",
+        "$629.1",
+        "$399.9",
+        "$299.95",
+        "$3,599.1"
+      ],
+      "removed": [],
+      "units_added": [
+        "billed monthly",
+        "billed annually"
+      ],
+      "units_removed": [],
+      "raw_summary": "Lusha: $49.9, $37.45, $449.1, $69.9, $52.45, $629.1, $399.9, $299.95, $3,599.1 new; units new: billed monthly, billed annually"
+    },
+    "note": "Published full self-serve USD list rates directly in static pricing HTML ($49.90/$37.45 Starter, $69.90/$52.45 Pro, $399.90/$299.95 Premium)."
+  },
+  {
+    "date": "2026-11-25",
+    "vendor": "Gojiberry",
+    "pricing_url": "https://gojiberry.ai/pricing",
+    "changes": {
+      "added": [
+        "$59.4"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Gojiberry: $99 still shown; $59.4 new"
+    },
+    "note": "BFCM 40% off promotion went live, displaying Pro at $59.40/mo alongside $99/mo standard list price."
+  },
+  {
+    "date": "2026-11-25",
+    "vendor": "HeyReach",
+    "pricing_url": "https://www.heyreach.io/pricing",
+    "changes": {
+      "added": [
+        "$45",
+        "$531",
+        "$228",
+        "$560",
+        "$6,713",
+        "$2,877",
+        "$1,680",
+        "$20,153",
+        "$8,637",
+        "$12,997"
+      ],
+      "removed": [
+        "$214",
+        "$759",
+        "$2,698",
+        "$8,097",
+        "$9,591",
+        "$28,790"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "HeyReach: $33, $64, $800, $2,399 and 21 more still shown; $214, $759, $2,698, $8,097, $9,591, $28,790 gone; $45, $531, $228, $560, $6,713, $2,877, $1,680, $20,153, $8,637, $12,997 new"
+    },
+    "note": "Black Friday promotional pricing went live across Growth, Agency, and Unlimited plans ($45/$531/$6,713/$20,153 replacing standard $759/$9,591/$28,790 annual rates)."
+  },
+  {
+    "date": "2026-11-27",
+    "vendor": "Dripify",
+    "pricing_url": "https://dripify.com/pricing/",
+    "changes": {
+      "added": [],
+      "removed": [
+        "$41.3",
+        "$55.3"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Dripify: $79, $59, $29, $49 and 2 more still shown; $41.3, $55.3 gone"
+    },
+    "note": "Initial Black Friday -30% annual promo prices ($41.30 Pro, $55.30 Advanced) rolled off after Nov 27 window."
+  },
+  {
+    "date": "2026-11-27",
+    "vendor": "La Growth Machine",
+    "pricing_url": "https://lagrowthmachine.com/pricing/",
+    "changes": {
+      "added": [
+        "€720",
+        "€40",
+        "€80"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "La Growth Machine: €60, €50, €120, €100 and 6 more still shown; €720, €40, €80 new"
+    },
+    "note": "Black Friday BF26 promo (\"4 months free / 12 for 8\") went live, surfacing €40, €80, and €720 discounted rates."
+  },
+  {
+    "date": "2026-12-01",
+    "vendor": "Dripify",
+    "pricing_url": "https://dripify.com/pricing/",
+    "changes": {
+      "added": [
+        "$41.3",
+        "$55.3"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Dripify: $79, $59, $29, $49 and 2 more still shown; $41.3, $55.3 new"
+    },
+    "note": "Cyber Monday extension briefly restored -30% annual promo rates ($41.30 Pro, $55.30 Advanced)."
+  },
+  {
+    "date": "2026-12-01",
+    "vendor": "Saleshandy",
+    "pricing_url": "https://www.saleshandy.com/pricing/",
+    "changes": {
+      "added": [
+        "$34",
+        "$408",
+        "$76",
+        "$912",
+        "$149",
+        "$1,788"
+      ],
+      "removed": [
+        "$26.52",
+        "$59.28",
+        "$116.22",
+        "$318.24",
+        "$711.36",
+        "$1,394.64"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Saleshandy: $41, $99, $189, $0 and 4 more still shown; $26.52, $59.28, $116.22, $318.24, $711.36, $1,394.64 gone; $34, $408, $76, $912, $149, $1,788 new"
+    },
+    "note": "Black Friday promo ended; annual plans reverted to standard list pricing ($34/$76/$149/mo; $408/$912/$1,788/yr)."
+  },
+  {
+    "date": "2026-12-02",
+    "vendor": "Reply.io",
+    "pricing_url": "https://reply.io/pricing/",
+    "changes": {
+      "added": [
+        "$210",
+        "$6"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Reply.io: $49, $69, $29, $89 and 33 more still shown; $210, $6 new"
+    },
+    "note": "Introduced new Agency Core tier starting from $210/mo (multi-workspace, unlimited clients/users/mailboxes) and $6/mo mailbox add-on."
+  },
+  {
+    "date": "2026-12-02",
+    "vendor": "HeyReach",
+    "pricing_url": "https://www.heyreach.io/pricing",
+    "changes": {
+      "added": [
+        "$214",
+        "$2,698",
+        "$8,097",
+        "$759",
+        "$9,591",
+        "$28,790"
+      ],
+      "removed": [
+        "$33",
+        "$45",
+        "$228",
+        "$531",
+        "$560",
+        "$1,680",
+        "$2,877",
+        "$6,713",
+        "$8,637",
+        "$12,997",
+        "$20,153"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "HeyReach: $79, $999, $2,999, $500 and 20 more still shown; $33, $45, $228, $531, $560, $1,680, $2,877, $6,713, $8,637, $12,997, $20,153 gone; $214, $2,698, $8,097, $759, $9,591, $28,790 new"
+    },
+    "note": "Black Friday promo ended; pricing reverted to standard list totals ($759/yr Growth 1-sender, $9,591/yr Agency 25-sender, $28,790/yr Unlimited)."
+  },
+  {
+    "date": "2026-12-02",
+    "vendor": "Dripify",
+    "pricing_url": "https://dripify.com/pricing/",
+    "changes": {
+      "added": [],
+      "removed": [
+        "$41.3",
+        "$55.3"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Dripify: $79, $59, $29, $49 and 2 more still shown; $41.3, $55.3 gone"
+    },
+    "note": "Cyber Monday promo ended permanently ($41.30 and $55.30 removed); returned to standard $59/$79 annual ($79/$99 monthly)."
+  },
+  {
+    "date": "2026-12-02",
+    "vendor": "Dux-Soup",
+    "pricing_url": "https://www.dux-soup.com/pricing",
+    "changes": {
+      "added": [],
+      "removed": [
+        "$49",
+        "$56"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Dux-Soup: $55, €36, $41.25, €49 and 2 more still shown; $49, $56 gone"
+    },
+    "note": "Black Friday promo ($49, $56) removed; returned to standard STACKED pricing ($55/$41.25 local, $99/$74.17 cloud)."
+  },
+  {
+    "date": "2026-12-02",
+    "vendor": "Zapier",
+    "pricing_url": "https://zapier.com/pricing",
+    "changes": {
+      "added": [],
+      "removed": [
+        "$13.33",
+        "$33.33",
+        "$66.67"
+      ],
+      "units_added": [],
+      "units_removed": [
+        "per account"
+      ],
+      "raw_summary": "Zapier: $19.99, $29.99, $39, $58.5 and 55 more still shown; $13.33, $33.33, $66.67 gone; units gone: per account"
+    },
+    "note": "Removed $13.33, $33.33, and $66.67 figures and per-account unit label from main pricing page."
+  },
+  {
+    "date": "2026-12-02",
+    "vendor": "La Growth Machine",
+    "pricing_url": "https://lagrowthmachine.com/pricing/",
+    "changes": {
+      "added": [],
+      "removed": [
+        "€40",
+        "€80",
+        "€720"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "La Growth Machine: €60, €50, €120, €100 and 6 more still shown; €40, €80, €720 gone"
+    },
+    "note": "Black Friday BF26 promo ended (€40, €80, €720 removed); reverted to standard €60/€120/€180 monthly (€50/€100/€150 yearly)."
+  },
+  {
+    "date": "2026-12-03",
+    "vendor": "AuthoredUp",
+    "pricing_url": "https://authoredup.com/pricing",
+    "changes": {
+      "added": [
+        "$199.5",
+        "$39.9",
+        "$448.5"
+      ],
+      "removed": [
+        "$12.47",
+        "$28.03",
+        "$89.77",
+        "$149.63",
+        "$336.38"
+      ],
+      "units_added": [
+        "billed annually"
+      ],
+      "units_removed": [],
+      "raw_summary": "AuthoredUp: $19.95, $15, $44.85, $16.63 and 2 more still shown; $12.47, $28.03, $89.77, $149.63, $336.38 gone; $199.5, $39.9, $448.5 new; units new: billed annually"
+    },
+    "note": "Black Friday promo ended ($12.47/$28.03/$89.77/$149.63/$336.38 removed); reverted to standard $19.95/mo ($16.63/mo billed $199.50/yr)."
+  },
+  {
+    "date": "2026-12-06",
+    "vendor": "Gojiberry",
+    "pricing_url": "https://gojiberry.ai/pricing",
+    "changes": {
+      "added": [],
+      "removed": [
+        "$59.4"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Gojiberry: $99 still shown; $59.4 gone"
+    },
+    "note": "BFCM 40% off promo ($59.40/mo) ended; Pro returned to $99/mo standard list price ($79.20/mo billed annually)."
+  },
+  {
+    "date": "2026-12-06",
+    "vendor": "Snov.io",
+    "pricing_url": "https://snov.io/pricing",
+    "changes": {
+      "added": [
+        "$29",
+        "$117",
+        "$74",
+        "$297"
+      ],
+      "removed": [
+        "$50",
+        "$221.4",
+        "$234",
+        "$594",
+        "$4,428"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Snov.io: $39, $69, $99, $189 and 12 more still shown; $50, $221.4, $234, $594, $4,428 gone; $29, $117, $74, $297 new"
+    },
+    "note": "Black Friday 50% annual promo expired (Dec 4 cutoff); reverted to standard -25% annual rates ($29.25 Starter, $74.25 Pro S)."
+  },
+  {
+    "date": "2026-12-06",
+    "vendor": "Saleshandy",
+    "pricing_url": "https://www.saleshandy.com/pricing/",
+    "changes": {
+      "added": [
+        "$8",
+        "$89",
+        "$72",
+        "$30",
+        "$107",
+        "$90",
+        "$17"
+      ],
+      "removed": [],
+      "units_added": [
+        "per user",
+        "billed quarterly",
+        "per mailbox"
+      ],
+      "units_removed": [],
+      "raw_summary": "Saleshandy: $34, $408, $41, $76 and 10 more still shown; $8, $89, $72, $30, $107, $90, $17 new; units new: per user, billed quarterly, per mailbox"
+    },
+    "note": "Added quarterly billing options and per-user / per-mailbox add-on pricing ($8, $17, $30, $72, $89, $90, $107) to pricing page."
+  }
+]
