@@ -2,21 +2,21 @@
   "title": "2026 B2B Sales & GTM Software Pricing Open Dataset",
   "maintained_by": "bravabase.ai",
   "license": "CC-BY-4.0",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-13",
   "study_url": "https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026",
   "interactive_index_url": "https://bravabase.ai/tools/sales-tool-pricing-index/",
   "stack_calculator_url": "https://bravabase.ai/tools/outbound-stack-cost-calculator/",
   "audit_window": {
     "start": "2026-11-12",
-    "end": "2026-12-08",
+    "end": "2026-12-13",
     "daily_snapshots_analyzed": 16,
-    "observed_price_change_events": 32
+    "observed_price_change_events": 30
   },
   "headline_metrics": {
     "vendors_tracked": 73,
     "usd_priced_vendors": 56,
     "usd_entry_range_monthly_equiv": {
-      "min_usd": 8.25,
+      "min_usd": 7.5,
       "max_usd": 3333.33
     },
     "quote_wall": {
@@ -37,10 +37,10 @@
       ]
     },
     "monthly_tax": {
-      "sample_size_usd_dual_billed": 42,
+      "sample_size_usd_dual_billed": 43,
       "median_markup_pct": 25.4,
-      "mean_markup_pct": 34.3,
-      "median_annual_discount_pct": 20.3,
+      "mean_markup_pct": 34,
+      "median_annual_discount_pct": 20.2,
       "lowest_markup": {
         "vendor": "Lavender",
         "markup_pct": 7.4
@@ -132,7 +132,7 @@
       "quote_only_pct": 28.6,
       "usd_priced_count": 10,
       "median_lowest_entry_usd": 39.04,
-      "min_entry_usd": 9,
+      "min_entry_usd": 7.5,
       "max_entry_usd": 74
     },
     "AI SDRs & AI Sales Agents": {
