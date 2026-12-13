@@ -559,5 +559,121 @@
       "raw_summary": "Saleshandy: $34, $408, $41, $76 and 10 more still shown; $8, $89, $72, $30, $107, $90, $17 new; units new: per user, billed quarterly, per mailbox"
     },
     "note": "Added quarterly billing options and per-user / per-mailbox add-on pricing ($8, $17, $30, $72, $89, $90, $107) to pricing page."
+  },
+  {
+    "date": "2026-12-13",
+    "vendor": "Clay",
+    "pricing_url": "https://www.clay.com/pricing",
+    "changes": {
+      "added": [
+        "$50"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Clay: $115, $54, $135, $180 and 27 more still shown; $50 new"
+    },
+    "note": "Clay: $115, $54, $135, $180 and 27 more still shown; $50 new"
+  },
+  {
+    "date": "2026-12-13",
+    "vendor": "Reply.io",
+    "pricing_url": "https://reply.io/pricing/",
+    "changes": {
+      "added": [
+        "$35",
+        "$176",
+        "$212",
+        "$248",
+        "$320",
+        "$572",
+        "$932",
+        "$1,652",
+        "$3,236",
+        "$63",
+        "$400",
+        "$1,920",
+        "$2,400",
+        "$3,600",
+        "$7,200"
+      ],
+      "removed": [
+        "$210"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Reply.io: $49, $69, $29, $89 and 34 more still shown; $210 gone; $35, $176, $212, $248, $320, $572, $932, $1,652, $3,236, $63, $400, $1,920, $2,400, $3,600, $7,200 new"
+    },
+    "note": "Reply.io: $49, $69, $29, $89 and 34 more still shown; $210 gone; $35, $176, $212, $248, $320, $572, $932, $1,652, $3,236, $63, $400, $1,920, $2,400, $3,600, $7,200 new"
+  },
+  {
+    "date": "2026-12-13",
+    "vendor": "La Growth Machine",
+    "pricing_url": "https://lagrowthmachine.com/pricing/",
+    "changes": {
+      "added": [],
+      "removed": [
+        "$3,000"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "La Growth Machine: €60, €50, €120, €100 and 5 more still shown; $3,000 gone"
+    },
+    "note": "La Growth Machine: €60, €50, €120, €100 and 5 more still shown; $3,000 gone"
+  },
+  {
+    "date": "2026-12-13",
+    "vendor": "Donna",
+    "pricing_url": "https://www.askdonna.com/pricing",
+    "changes": {
+      "added": [
+        "$12"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Donna: $12 new"
+    },
+    "note": "Donna: $12 new"
+  },
+  {
+    "date": "2026-12-13",
+    "vendor": "Calendly",
+    "pricing_url": "https://calendly.com/pricing",
+    "changes": {
+      "added": [
+        "$5,000",
+        "$15,000"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Calendly: $10, $16, $15K still shown; $5,000, $15,000 new"
+    },
+    "note": "Calendly: $10, $16, $15K still shown; $5,000, $15,000 new"
+  },
+  {
+    "date": "2026-12-13",
+    "vendor": "Evaboot",
+    "pricing_url": "https://evaboot.com/pricing",
+    "changes": {
+      "added": [],
+      "removed": [
+        "$0.04",
+        "$0.07",
+        "$29",
+        "$49",
+        "$99",
+        "$149",
+        "$299"
+      ],
+      "units_added": [
+        "per month",
+        "billed annually"
+      ],
+      "units_removed": [],
+      "raw_summary": "Evaboot: $9, $0.09 still shown; $0.04, $0.07, $29, $49, $99, $149, $299 gone; units new: per month, billed annually"
+    },
+    "note": "Evaboot: $9, $0.09 still shown; $0.04, $0.07, $29, $49, $99, $149, $299 gone; units new: per month, billed annually"
   }
 ]

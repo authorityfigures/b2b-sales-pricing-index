@@ -9,8 +9,8 @@
   "audit_window": {
     "start": "2026-11-12",
     "end": "2026-12-08",
-    "daily_snapshots_analyzed": 15,
-    "observed_price_change_events": 26
+    "daily_snapshots_analyzed": 16,
+    "observed_price_change_events": 32
   },
   "headline_metrics": {
     "vendors_tracked": 73,
