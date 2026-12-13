@@ -175,8 +175,8 @@ const VENDOR_SPECS = {
     quote_only: false,
     has_free_plan_or_trial: false,
     monthly: 9,
-    annual: null,
-    verifyTokens: ['$9/mo'],
+    annual: 7.5,
+    verifyTokens: ['$9/mo', '$7.50/mo'],
     analysis_url: null,
   },
 
@@ -749,6 +749,8 @@ const IGNORED_SNAPSHOT_EVENTS = new Set([
   '2026-12-03|Snov.io', // Minor $1,000 -> $0 copy diff prior to Dec 6 BFCM expiration
   '2026-12-06|Fin', // $65 <-> $30 A/B crawl flicker (reverted Dec 8)
   '2026-12-08|Fin', // Reversion of Dec 6 $30 -> $65 A/B crawl flicker
+  '2026-12-13|Donna', // $12 token is "Donna raises $12 million in Series A" banner, not a plan price; Donna remains quote-only
+  '2026-12-13|La Growth Machine', // $3,000 non-pricing copy removed; EUR/USD plan rates unchanged
 ]);
 
 const CURATED_EVENT_NOTES = {
@@ -804,6 +806,14 @@ const CURATED_EVENT_NOTES = {
     'Black Friday 50% annual promo expired (Dec 4 cutoff); reverted to standard -25% annual rates ($29.25 Starter, $74.25 Pro S).',
   '2026-12-06|Saleshandy':
     'Added quarterly billing options and per-user / per-mailbox add-on pricing ($8, $17, $30, $72, $89, $90, $107) to pricing page.',
+  '2026-12-13|Clay':
+    'Launched $50/mo monthly-only Flex entry tier (3,000 Actions + 500 Data Credits, up to 1,000 leads sequenced, no signals/CRM/webhooks) below Launch ($167/$185); 31 Dec 2026 legacy cutoff unchanged.',
+  '2026-12-13|Evaboot':
+    'Replaced named Starter/Grow/Scale plans with a 9-stop 100–200K credit slider (adding 50K $499, 100K $899, 200K $1,699) and launched annual billing (save 2 months: $90/yr to $16,990/yr, 100K $8,890/yr).',
+  '2026-12-13|Reply.io':
+    'Launched year-one holiday promos MERRY30 (-30% annual Email Volume from $35/user/mo & Multichannel $63/user/mo) and MERRY20 (-20% annual Jason AI SDR from $400/mo); standard list rates unchanged; $210 Agency Core token left main pricing page.',
+  '2026-12-13|Calendly':
+    'Added explicit invoice-billing minimums to live pricing FAQ ($5,000 Standard/Teams, $15,000 Enterprise); seat list prices unchanged.',
 };
 
 function cleanFact(text) {
@@ -1083,13 +1093,13 @@ function buildSummary(vendors, priceChangeMeta) {
     title: '2026 B2B Sales & GTM Software Pricing Open Dataset',
     maintained_by: 'bravabase.ai',
     license: 'CC-BY-4.0',
-    updated_at: '2026-12-08',
+    updated_at: '2026-12-13',
     study_url: 'https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026',
     interactive_index_url: 'https://bravabase.ai/tools/sales-tool-pricing-index/',
     stack_calculator_url: 'https://bravabase.ai/tools/outbound-stack-cost-calculator/',
     audit_window: {
       start: '2026-11-12',
-      end: '2026-12-08',
+      end: '2026-12-13',
       daily_snapshots_analyzed: priceChangeMeta.snapshotCount,
       observed_price_change_events: priceChangeMeta.events.length,
     },

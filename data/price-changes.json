@@ -573,7 +573,7 @@
       "units_removed": [],
       "raw_summary": "Clay: $115, $54, $135, $180 and 27 more still shown; $50 new"
     },
-    "note": "Clay: $115, $54, $135, $180 and 27 more still shown; $50 new"
+    "note": "Launched $50/mo monthly-only Flex entry tier (3,000 Actions + 500 Data Credits, up to 1,000 leads sequenced, no signals/CRM/webhooks) below Launch ($167/$185); 31 Dec 2026 legacy cutoff unchanged."
   },
   {
     "date": "2026-12-13",
@@ -604,37 +604,7 @@
       "units_removed": [],
       "raw_summary": "Reply.io: $49, $69, $29, $89 and 34 more still shown; $210 gone; $35, $176, $212, $248, $320, $572, $932, $1,652, $3,236, $63, $400, $1,920, $2,400, $3,600, $7,200 new"
     },
-    "note": "Reply.io: $49, $69, $29, $89 and 34 more still shown; $210 gone; $35, $176, $212, $248, $320, $572, $932, $1,652, $3,236, $63, $400, $1,920, $2,400, $3,600, $7,200 new"
-  },
-  {
-    "date": "2026-12-13",
-    "vendor": "La Growth Machine",
-    "pricing_url": "https://lagrowthmachine.com/pricing/",
-    "changes": {
-      "added": [],
-      "removed": [
-        "$3,000"
-      ],
-      "units_added": [],
-      "units_removed": [],
-      "raw_summary": "La Growth Machine: €60, €50, €120, €100 and 5 more still shown; $3,000 gone"
-    },
-    "note": "La Growth Machine: €60, €50, €120, €100 and 5 more still shown; $3,000 gone"
-  },
-  {
-    "date": "2026-12-13",
-    "vendor": "Donna",
-    "pricing_url": "https://www.askdonna.com/pricing",
-    "changes": {
-      "added": [
-        "$12"
-      ],
-      "removed": [],
-      "units_added": [],
-      "units_removed": [],
-      "raw_summary": "Donna: $12 new"
-    },
-    "note": "Donna: $12 new"
+    "note": "Launched year-one holiday promos MERRY30 (-30% annual Email Volume from $35/user/mo & Multichannel $63/user/mo) and MERRY20 (-20% annual Jason AI SDR from $400/mo); standard list rates unchanged; $210 Agency Core token left main pricing page."
   },
   {
     "date": "2026-12-13",
@@ -650,7 +620,7 @@
       "units_removed": [],
       "raw_summary": "Calendly: $10, $16, $15K still shown; $5,000, $15,000 new"
     },
-    "note": "Calendly: $10, $16, $15K still shown; $5,000, $15,000 new"
+    "note": "Added explicit invoice-billing minimums to live pricing FAQ ($5,000 Standard/Teams, $15,000 Enterprise); seat list prices unchanged."
   },
   {
     "date": "2026-12-13",
@@ -674,6 +644,6 @@
       "units_removed": [],
       "raw_summary": "Evaboot: $9, $0.09 still shown; $0.04, $0.07, $29, $49, $99, $149, $299 gone; units new: per month, billed annually"
     },
-    "note": "Evaboot: $9, $0.09 still shown; $0.04, $0.07, $29, $49, $99, $149, $299 gone; units new: per month, billed annually"
+    "note": "Replaced named Starter/Grow/Scale plans with a 9-stop 100–200K credit slider (adding 50K $499, 100K $899, 200K $1,699) and launched annual billing (save 2 months: $90/yr to $16,990/yr, 100K $8,890/yr)."
   }
 ]
