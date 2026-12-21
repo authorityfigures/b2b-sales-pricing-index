@@ -9,8 +9,8 @@
   "audit_window": {
     "start": "2026-11-12",
     "end": "2026-12-13",
-    "daily_snapshots_analyzed": 16,
-    "observed_price_change_events": 30
+    "daily_snapshots_analyzed": 19,
+    "observed_price_change_events": 42
   },
   "headline_metrics": {
     "vendors_tracked": 73,
@@ -140,7 +140,7 @@
       "quote_only_count": 1,
       "quote_only_pct": 12.5,
       "usd_priced_count": 6,
-      "median_lowest_entry_usd": 375,
+      "median_lowest_entry_usd": 199.5,
       "min_entry_usd": 79,
       "max_entry_usd": 3000
     },
@@ -149,7 +149,7 @@
       "quote_only_count": 1,
       "quote_only_pct": 11.1,
       "usd_priced_count": 8,
-      "median_lowest_entry_usd": 33,
+      "median_lowest_entry_usd": 35.38,
       "min_entry_usd": 25,
       "max_entry_usd": 55
     },
@@ -167,7 +167,7 @@
       "quote_only_count": 0,
       "quote_only_pct": 0,
       "usd_priced_count": 5,
-      "median_lowest_entry_usd": 29.99,
+      "median_lowest_entry_usd": 49.99,
       "min_entry_usd": 17.1,
       "max_entry_usd": 167
     },

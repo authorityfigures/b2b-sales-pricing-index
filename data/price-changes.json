@@ -645,5 +645,251 @@
       "raw_summary": "Evaboot: $9, $0.09 still shown; $0.04, $0.07, $29, $49, $99, $149, $299 gone; units new: per month, billed annually"
     },
     "note": "Replaced named Starter/Grow/Scale plans with a 9-stop 100–200K credit slider (adding 50K $499, 100K $899, 200K $1,699) and launched annual billing (save 2 months: $90/yr to $16,990/yr, 100K $8,890/yr)."
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "ZoomInfo",
+    "pricing_url": "https://www.zoominfo.com/pricing",
+    "changes": {
+      "added": [
+        "$10K"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "ZoomInfo: $3K still shown; $10K new"
+    },
+    "note": "ZoomInfo: $3K still shown; $10K new"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "Fin",
+    "pricing_url": "https://fin.ai/pricing",
+    "changes": {
+      "added": [
+        "$30"
+      ],
+      "removed": [
+        "$65"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Fin: $0.99, $19, $10M, $1.99 and 9 more still shown; $65 gone; $30 new"
+    },
+    "note": "Fin: $0.99, $19, $10M, $1.99 and 9 more still shown; $65 gone; $30 new"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "Snov.io",
+    "pricing_url": "https://snov.io/pricing",
+    "changes": {
+      "added": [
+        "$36.75",
+        "$36",
+        "$147",
+        "$89",
+        "$357",
+        "$119",
+        "$219",
+        "$419",
+        "$799"
+      ],
+      "removed": [
+        "$29",
+        "$39",
+        "$74",
+        "$99",
+        "$117",
+        "$189",
+        "$297",
+        "$369",
+        "$738"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Snov.io: $69, $49, $12, $5 and 7 more still shown; $29, $39, $74, $99, $117, $189, $297, $369, $738 gone; $36.75, $36, $147, $89, $357, $119, $219, $419, $799 new"
+    },
+    "note": "Snov.io: $69, $49, $12, $5 and 7 more still shown; $29, $39, $74, $99, $117, $189, $297, $369, $738 gone; $36.75, $36, $147, $89, $357, $119, $219, $419, $799 new"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "Dux-Soup",
+    "pricing_url": "https://www.dux-soup.com/pricing",
+    "changes": {
+      "added": [],
+      "removed": [],
+      "units_added": [
+        "per seat",
+        "per month"
+      ],
+      "units_removed": [],
+      "raw_summary": "Dux-Soup: $55, €49, €36, $41.25 and 2 more still shown; units new: per seat, per month"
+    },
+    "note": "Dux-Soup: $55, €49, €36, $41.25 and 2 more still shown; units new: per seat, per month"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "Valley",
+    "pricing_url": "https://www.joinvalley.co/pricing",
+    "changes": {
+      "added": [
+        "$149",
+        "$1,000",
+        "$50"
+      ],
+      "removed": [
+        "$200",
+        "$500",
+        "$1,499"
+      ],
+      "units_added": [],
+      "units_removed": [
+        "per seat"
+      ],
+      "raw_summary": "Valley: $200, $500, $1,499 gone; $149, $1,000, $50 new; units gone: per seat"
+    },
+    "note": "Valley: $200, $500, $1,499 gone; $149, $1,000, $50 new; units gone: per seat"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "LinkedIn Premium",
+    "pricing_url": "https://premium.linkedin.com/small-business/business",
+    "changes": {
+      "added": [
+        "$179.97",
+        "A$191.97",
+        "C$191.97",
+        "€134",
+        "£128.98",
+        "$917.88",
+        "€695"
+      ],
+      "removed": [
+        "€695.87",
+        "$917.98"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "LinkedIn Premium: $69.99, $539.88, A$74.99, A$599.89 and 14 more still shown; €695.87, $917.98 gone; $179.97, A$191.97, C$191.97, €134, £128.98, $917.88, €695 new"
+    },
+    "note": "LinkedIn Premium: $69.99, $539.88, A$74.99, A$599.89 and 14 more still shown; €695.87, $917.98 gone; $179.97, A$191.97, C$191.97, €134, £128.98, $917.88, €695 new"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "Lindy",
+    "pricing_url": "https://www.lindy.ai/pricing",
+    "changes": {
+      "added": [
+        "$49.99"
+      ],
+      "removed": [
+        "$29.99"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Lindy: $50, $0, $10 still shown; $29.99 gone; $49.99 new"
+    },
+    "note": "Lindy: $50, $0, $10 still shown; $29.99 gone; $49.99 new"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "n8n",
+    "pricing_url": "https://n8n.io/pricing/",
+    "changes": {
+      "added": [
+        "€2",
+        "€5",
+        "€6",
+        "€0",
+        "€7"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "n8n: €20, €50, €667 still shown; €2, €5, €6, €0, €7 new"
+    },
+    "note": "n8n: €20, €50, €667 still shown; €2, €5, €6, €0, €7 new"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "ChatGPT",
+    "pricing_url": "https://chatgpt.com/pricing",
+    "changes": {
+      "added": [
+        "$0",
+        "$8",
+        "$20",
+        "$100",
+        "$500",
+        "$200"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "ChatGPT: $0, $8, $20, $100, $500, $200 new"
+    },
+    "note": "ChatGPT: $0, $8, $20, $100, $500, $200 new"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "Mailshake",
+    "pricing_url": "https://mailshake.com/pricing/",
+    "changes": {
+      "added": [],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [
+        "per account"
+      ],
+      "raw_summary": "Mailshake: $29, $49, $99, $19 and 1 more still shown; units gone: per account"
+    },
+    "note": "Mailshake: $29, $49, $99, $19 and 1 more still shown; units gone: per account"
+  },
+  {
+    "date": "2026-12-20",
+    "vendor": "Apify",
+    "pricing_url": "https://apify.com/pricing",
+    "changes": {
+      "added": [
+        "$1.9M",
+        "$0.15",
+        "$0.1",
+        "$1,000",
+        "$5,000",
+        "$20",
+        "$200"
+      ],
+      "removed": [
+        "$1.25",
+        "$1.5",
+        "$2M"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Apify: $3K, $0, $5, $19 and 27 more still shown; $1.25, $1.5, $2M gone; $1.9M, $0.15, $0.1, $1,000, $5,000, $20, $200 new"
+    },
+    "note": "Apify: $3K, $0, $5, $19 and 27 more still shown; $1.25, $1.5, $2M gone; $1.9M, $0.15, $0.1, $1,000, $5,000, $20, $200 new"
+  },
+  {
+    "date": "2026-12-21",
+    "vendor": "Apify",
+    "pricing_url": "https://apify.com/pricing",
+    "changes": {
+      "added": [
+        "$2.7",
+        "$1.5",
+        "$23",
+        "$5M"
+      ],
+      "removed": [
+        "$2.3",
+        "$20",
+        "$200"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Apify: $1.9M, $3K, $0, $5 and 31 more still shown; $2.3, $20, $200 gone; $2.7, $1.5, $23, $5M new"
+    },
+    "note": "Apify: $1.9M, $3K, $0, $5 and 31 more still shown; $2.3, $20, $200 gone; $2.7, $1.5, $23, $5M new"
   }
 ]
