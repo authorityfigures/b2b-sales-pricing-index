@@ -871,6 +871,7 @@ function buildBravabaseEntry(bravabaseBlock) {
 
 function buildVendors(facts) {
   const vendors = [];
+  const skipped = [];
 
   for (const comp of facts.competitors) {
     const spec = VENDOR_SPECS[comp.name];
@@ -906,25 +907,15 @@ function buildVendors(facts) {
         bravabase_analysis_url: spec.analysis_url,
       });
     } else {
-      // Fallback for any newly added vendor in future facts.json updates
-      const quoteOnly = /quote[- ]only|no published (dollar )?prices|request pricing|get a quote/i.test(
-        allFactsJoined
-      );
-      const hasFree = /\bfree\b|\btrial\b/i.test(allFactsJoined) && !/no free (plan|trial)/i.test(allFactsJoined);
-      vendors.push({
-        name: comp.name,
-        category: CATEGORIES.ADJACENT,
-        pricing_url: comp.source,
-        last_checked: comp.checked,
-        quote_only: quoteOnly,
-        has_free_plan_or_trial: hasFree,
-        summary_fact: buildSummaryFact(comp),
-        extracted_monthly_usd: null,
-        extracted_annual_monthly_usd: null,
-        monthly_tax_pct: null,
-        bravabase_analysis_url: null,
-      });
+      // Skip uncurated entries not yet in VENDOR_SPECS to keep the 73-vendor index valid and categorized.
+      skipped.push(comp.name);
     }
+  }
+
+  if (skipped.length > 0) {
+    console.log(
+      `  - skipped ${skipped.length} facts.json entries not in VENDOR_SPECS: ${skipped.join(', ')}`
+    );
   }
 
   // Include bravabase itself using the exact same rules and schema
@@ -1088,18 +1079,24 @@ function buildSummary(vendors, priceChangeMeta) {
   }
 
   allLowestUsd.sort((a, b) => a - b);
+  const latestChecked =
+    vendors
+      .map((v) => v.last_checked)
+      .filter(Boolean)
+      .sort()
+      .pop() || '2026-12-23';
 
   return {
     title: '2026 B2B Sales & GTM Software Pricing Open Dataset',
     maintained_by: 'bravabase.ai',
     license: 'CC-BY-4.0',
-    updated_at: '2026-12-13',
+    updated_at: latestChecked,
     study_url: 'https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026',
     interactive_index_url: 'https://bravabase.ai/tools/sales-tool-pricing-index/',
     stack_calculator_url: 'https://bravabase.ai/tools/outbound-stack-cost-calculator/',
     audit_window: {
       start: '2026-11-12',
-      end: '2026-12-13',
+      end: latestChecked,
       daily_snapshots_analyzed: priceChangeMeta.snapshotCount,
       observed_price_change_events: priceChangeMeta.events.length,
     },
