@@ -2,15 +2,15 @@
   "title": "2026 B2B Sales & GTM Software Pricing Open Dataset",
   "maintained_by": "bravabase.ai",
   "license": "CC-BY-4.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-23",
   "study_url": "https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026",
   "interactive_index_url": "https://bravabase.ai/tools/sales-tool-pricing-index/",
   "stack_calculator_url": "https://bravabase.ai/tools/outbound-stack-cost-calculator/",
   "audit_window": {
     "start": "2026-11-12",
-    "end": "2026-12-13",
-    "daily_snapshots_analyzed": 19,
-    "observed_price_change_events": 42
+    "end": "2026-12-23",
+    "daily_snapshots_analyzed": 21,
+    "observed_price_change_events": 46
   },
   "headline_metrics": {
     "vendors_tracked": 73,
