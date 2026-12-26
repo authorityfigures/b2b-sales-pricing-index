@@ -1,8 +1,8 @@
 # Changelog — Observed B2B Sales Software Pricing Shifts (Nov–Dec 2026)
 
-Every entry below records a verified pricing change, packaging restructure, or seasonal promotion window observed across live vendor pricing pages between **18 November and 25 December 2026**.
+Every entry below records a verified pricing change, packaging restructure, or seasonal promotion window observed across live vendor pricing pages between **18 November and 26 December 2026**.
 
-Machine-readable log: [`data/price-changes.json`](./data/price-changes.json) (38 observed snapshot events across 24 daily price-watch snapshots).  
+Machine-readable log: [`data/price-changes.json`](./data/price-changes.json) (39 observed snapshot events across 24 daily price-watch snapshots).  
 Live web tracker: [bravabase.ai/pricing-changes/](https://bravabase.ai/pricing-changes/)
 
 ---
@@ -13,6 +13,7 @@ Beyond temporary Black Friday / Cyber Monday promotions, our live browser and sn
 
 | Date | Vendor | Structural Change Verified |
 | :--- | :--- | :--- |
+| **2026-12-26** | **Reply.io** | Ended year-one holiday promos `MERRY30` (`-30%`) and `MERRY20` (`-20%`); restored standard list pricing and returned **Agency Core** (`Starts from $210/mo`) to live [`reply.io/pricing/`](https://reply.io/pricing/). |
 | **2026-12-25** | **ZoomInfo** | Published **GTM One Pro** (`Starting at $10K per year`, Recommended) between **Starter** (`$3K/yr`, unlimited users) and custom Enterprise on [`zoominfo.com/pricing`](https://www.zoominfo.com/pricing). |
 | **2026-12-25** | **Meet Alfred** | Published **Unlimited** at **`$1,499/mo` billed annually** (`$17,988/yr`, previously quote-only) with unlimited seats, dedicated CSM, custom white label, and 10,000 Lead Finder results. |
 | **2026-12-20** | **ZoomInfo** | Exited quote-only pricing with **GTM One Starter** (`Starting at $3K per year`, unlimited users, dual credit pools, Chorus, pay-once-per-record). |
@@ -32,7 +33,10 @@ Beyond temporary Black Friday / Cyber Monday promotions, our live browser and sn
 
 ---
 
-## Daily Snapshot Log (2026-11-19 to 2026-12-25)
+## Daily Snapshot Log (2026-11-19 to 2026-12-26)
+
+### 2026-12-26
+- **Reply.io** ([pricing](https://reply.io/pricing/)) — Year-one holiday promos `MERRY30` (`-30%`) and `MERRY20` (`-20%`) ended (`$35/$63/$400` discounted rates removed); standard list pricing (`$49/$59` Email Volume, `$89/$99` Multichannel, `$500/$800` Jason AI SDR) restored and **Agency Core** (`from $210/mo`) returned to live `/pricing/`.
 
 ### 2026-12-25
 - **ZoomInfo** ([pricing](https://www.zoominfo.com/pricing)) — Published **GTM One Pro** (`Starting at $10K per year`, Recommended) between Starter (`$3K/yr`, unlimited users) and custom Enterprise, adding discounted credit pricing, CRM enrichment credits, and scaled workflow credits. Verified live after Dec 24 DNS outage recovery.

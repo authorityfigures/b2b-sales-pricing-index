@@ -802,5 +802,36 @@
       "raw_summary": "Meet Alfred: Unlimited tier published at $1,499/mo billed annually ($17,988/yr)"
     },
     "note": "Published Unlimited tier at $1,499/mo billed annually ($17,988/yr, previously custom/quote-only), including unlimited seats, white-glove onboarding, dedicated success manager, 24/7 priority support, custom white label, and 10,000 Lead Finder results. LinkedIn Only ($39/$59), Multi-Channel ($49/$69), and Agency ($59/$79) unchanged. Verified live Dec 25 after Dec 24 DNS outage recovery."
+  },
+  {
+    "date": "2026-12-26",
+    "vendor": "Reply.io",
+    "pricing_url": "https://reply.io/pricing/",
+    "changes": {
+      "added": [
+        "$210"
+      ],
+      "removed": [
+        "$35",
+        "$63",
+        "$176",
+        "$212",
+        "$248",
+        "$320",
+        "$400",
+        "$572",
+        "$932",
+        "$1,652",
+        "$1,920",
+        "$2,400",
+        "$3,236",
+        "$3,600",
+        "$7,200"
+      ],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Reply.io: $49, $69, $29, $89 and 34 more still shown; $35, $63, $176, $212, $248, $320, $400, $572, $932, $1,652, $1,920, $2,400, $3,236, $3,600, $7,200 gone; $210 new"
+    },
+    "note": "Holiday promos MERRY30 (-30%) and MERRY20 (-20%) ended ($35/$63/$400 discounted rates removed); standard list pricing ($49/$59 Email Volume, $89/$99 Multichannel, $500/$800 Jason AI SDR) restored and Agency Core (from $210/mo) returned to live /pricing/."
   }
 ]

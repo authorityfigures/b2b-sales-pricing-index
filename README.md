@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Vendors Tracked](https://img.shields.io/badge/Vendors%20Tracked-73-0f766e.svg)](./data/vendors.json)
-[![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--12--25-2563eb.svg)](./data/summary.json)
+[![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--12--26-2563eb.svg)](./data/summary.json)
 [![Validate Dataset](https://github.com/authorityfigures/b2b-sales-pricing-index/actions/workflows/validate.yml/badge.svg)](https://github.com/authorityfigures/b2b-sales-pricing-index/actions/workflows/validate.yml)
 
 **The open, machine-readable dataset of live-audited B2B sales, outbound, AI SDR, contact database, and GTM software pricing — maintained by [bravabase.ai](https://bravabase.ai/).**
@@ -22,7 +22,7 @@ Every price, credit weight, billing rule, and changelog entry in this repository
 | **Median "Monthly Tax"** | **+25.4%** markup *(mean +34.0%)* | Across 43 self-serve USD vendors publishing both monthly and annual entry rates (median annual discount **20.2%**). Ranges from **+7.4%** (Lavender) and **+10.8%** (Clay Launch) up to **+107.5%** (RocketReach US Essentials, `$69/mo` vs `$399/yr`). |
 | **Verified Email Cost Spread** | **24×** (`$0.025` – `$0.582`) | Across 13 live-verified contact tools on monthly entry plans: from **`$0.025`** (Hunter Starter) and **`$0.026`** (Apollo Basic) to **`$0.582`** (UpLead Essentials). Direct-dial phone lookups range from **`$0.05`** (Lead411 Spark) and **`$0.21`** (Apollo 8 cr) to **`$0.65`** (Kaspr Starter) and **`$1.98`** (bravabase base AI credits; **`$0.39`** on non-expiring top-ups). |
 | **Classic Multi-Tool Stack Cost** | **`$4,882` / `$15,162` / `$58,888`/yr** | Standard 4-tool stack (Apollo Basic + Clay Launch + HeyReach Growth + Instantly) + LinkedIn Sales Navigator Core for **1 / 5 / 25 reps** billed annually (**`$5,952` / `$19,343` / `$76,701`/yr** billed monthly). Upgrading to Apollo Pro + Clay Growth raises 5-rep annual spend to **`$20,310`/yr** and 25-rep to **`$71,236`/yr**. |
-| **Observed Pricing Shifts** | **38 verified events** | Logged across 24 daily price-watch snapshots (`2026-11-18` → `2026-12-25`), capturing Black Friday / Cyber Monday promo windows plus lasting shifts at Apollo, Clay (`$50` Flex), Evaboot, Expandi, Lindy, Meet Alfred (`$1,499/mo` Unlimited), Reply.io, Snov.io, Valley, ZoomInfo (`GTM One`), and La Growth Machine. See [`CHANGELOG.md`](./CHANGELOG.md). |
+| **Observed Pricing Shifts** | **39 verified events** | Logged across 24 daily price-watch snapshots (`2026-11-18` → `2026-12-26`), capturing Black Friday / Cyber Monday and holiday promo windows plus lasting shifts at Apollo, Clay (`$50` Flex), Evaboot, Expandi, Lindy, Meet Alfred (`$1,499/mo` Unlimited), Reply.io (`$210` Agency Core), Snov.io, Valley, ZoomInfo (`GTM One`), and La Growth Machine. See [`CHANGELOG.md`](./CHANGELOG.md). |
 
 ---
 
@@ -32,7 +32,7 @@ Every price, credit weight, billing rule, and changelog entry in this repository
 | :--- | :--- | :--- |
 | [`data/vendors.json`](./data/vendors.json) | JSON | Structured array of all **73 audited vendors** (`name`, `category`, `pricing_url`, `last_checked`, `quote_only`, `has_free_plan_or_trial`, `summary_fact`, `extracted_monthly_usd`, `extracted_annual_monthly_usd`, `monthly_tax_pct`, `bravabase_analysis_url`). |
 | [`data/vendors.csv`](./data/vendors.csv) | RFC-4180 CSV | Exact row-for-row parity with `vendors.json`, ready for Excel, Google Sheets, DuckDB, and `pandas`. |
-| [`data/price-changes.json`](./data/price-changes.json) | JSON | Chronological log of **38 observed pricing shifts & promo events** across 24 daily snapshots (Nov–Dec 2026). |
+| [`data/price-changes.json`](./data/price-changes.json) | JSON | Chronological log of **39 observed pricing shifts & promo events** across 24 daily snapshots (Nov–Dec 2026). |
 | [`data/summary.json`](./data/summary.json) | JSON | Verified headline aggregates, category medians, unit-cost spread, and worked 1/5/25-rep stack totals matching the [2026 Pricing Study](https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026). |
 
 ---
@@ -114,7 +114,7 @@ console.log(`Quote-only vendors (${quoteOnly.length}/${vendors.length}):`, quote
 | **lemlist** | Cold Email / Multichannel | $69 | $55 | +25.5% | Yes | 2026-12-08 | [Pricing](https://www.lemlist.com/pricing) · [Deep Dive](https://bravabase.ai/compare/bravabase-vs-lemlist/) |
 | **Mailshake** | Cold Email | $29 | $25 | +16.0% | No | 2026-12-20 | [Pricing](https://mailshake.com/pricing/) |
 | **Outreach** | Sales Engagement | Quote-only | Quote-only | — | No | 2026-11-13 | [Pricing](https://www.outreach.ai/pricing) |
-| **Reply.io** | Cold Email / Multichannel | $59 | $49 | +20.4% | Yes | 2026-12-13 | [Pricing](https://reply.io/pricing/) · [Deep Dive](https://bravabase.ai/compare/reply-io-pricing/) |
+| **Reply.io** | Cold Email / Multichannel | $59 | $49 | +20.4% | Yes | 2026-12-26 | [Pricing](https://reply.io/pricing/) · [Deep Dive](https://bravabase.ai/compare/reply-io-pricing/) |
 | **Saleshandy** | Cold Email | $41 | $34 | +20.6% | Yes | 2026-12-22 | [Pricing](https://www.saleshandy.com/pricing/) |
 | **Smartlead** | Cold Email | $39 | $32 | +21.9% | Yes | 2026-12-03 | [Pricing](https://www.smartlead.ai/pricing) · [Deep Dive](https://bravabase.ai/compare/smartlead-pricing/) |
 | **Snov.io** | Cold Email | $49 | $36.75 | +33.3% | Yes | 2026-12-20 | [Pricing](https://snov.io/pricing) · [Deep Dive](https://bravabase.ai/compare/snov-io-pricing/) |
@@ -221,7 +221,7 @@ You are welcome to quote any statistic, chart, or table from this repository in 
 ### Markdown Citation
 
 ```markdown
-Source: [B2B Sales & GTM Software Pricing Index (73 Vendors Audited)](https://github.com/authorityfigures/b2b-sales-pricing-index), maintained by [bravabase.ai](https://bravabase.ai/tools/sales-tool-pricing-index/) (CC-BY-4.0, updated 2026-12-25). Full analysis: [2026 State of B2B Sales Software Pricing Study](https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026).
+Source: [B2B Sales & GTM Software Pricing Index (73 Vendors Audited)](https://github.com/authorityfigures/b2b-sales-pricing-index), maintained by [bravabase.ai](https://bravabase.ai/tools/sales-tool-pricing-index/) (CC-BY-4.0, updated 2026-12-26). Full analysis: [2026 State of B2B Sales Software Pricing Study](https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026).
 ```
 
 ### BibTeX

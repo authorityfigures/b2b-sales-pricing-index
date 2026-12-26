@@ -761,6 +761,7 @@ const IGNORED_SNAPSHOT_EVENTS = new Set([
   '2026-12-22|Fin', // Reversion of Dec 20 Early Stage calculator toggle ($30 -> $65)
   '2026-12-22|Saleshandy', // Collapsed accordion/unit labels; Dec 23 live check confirmed prices unchanged
   '2026-12-22|Apify', // Reversion of Dec 21 dynamic token flicker
+  '2026-12-26|Fin', // Early Stage calculator toggle flip ($30 -> $65); standard $0.99/resolution + $49/mo min unchanged
 ]);
 
 const CURATED_EVENT_NOTES = {
@@ -836,6 +837,8 @@ const CURATED_EVENT_NOTES = {
     'Raised entry plan +66.7% from $29.99/mo to $49.99/mo.',
   '2026-12-22|ZoomInfo':
     'Temporary removal of the $10K/yr preview token from zoominfo.com/pricing before GTM One Pro launched permanently on Dec 25.',
+  '2026-12-26|Reply.io':
+    'Holiday promos MERRY30 (-30%) and MERRY20 (-20%) ended ($35/$63/$400 discounted rates removed); standard list pricing ($49/$59 Email Volume, $89/$99 Multichannel, $500/$800 Jason AI SDR) restored and Agency Core (from $210/mo) returned to live /pricing/.',
 };
 
 const CURATED_EXTRA_EVENTS = [
