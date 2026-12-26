@@ -1,30 +1,58 @@
 # Changelog — Observed B2B Sales Software Pricing Shifts (Nov–Dec 2026)
 
-Every entry below records a verified pricing change, packaging restructure, or seasonal promotion window observed across live vendor pricing pages between **18 November and 8 December 2026**.
+Every entry below records a verified pricing change, packaging restructure, or seasonal promotion window observed across live vendor pricing pages between **18 November and 25 December 2026**.
 
-Machine-readable log: [`data/price-changes.json`](./data/price-changes.json) (26 observed snapshot events across 15 daily price-watch snapshots).  
+Machine-readable log: [`data/price-changes.json`](./data/price-changes.json) (38 observed snapshot events across 24 daily price-watch snapshots).  
 Live web tracker: [bravabase.ai/pricing-changes/](https://bravabase.ai/pricing-changes/)
 
 ---
 
 ## Notable Structural & Packaging Changes (Nov–Dec 2026)
 
-Beyond temporary Black Friday / Cyber Monday promotions, our live browser and snapshot audits documented seven lasting structural changes:
+Beyond temporary Black Friday / Cyber Monday promotions, our live browser and snapshot audits documented lasting structural changes:
 
 | Date | Vendor | Structural Change Verified |
 | :--- | :--- | :--- |
+| **2026-12-25** | **ZoomInfo** | Published **GTM One Pro** (`Starting at $10K per year`, Recommended) between **Starter** (`$3K/yr`, unlimited users) and custom Enterprise on [`zoominfo.com/pricing`](https://www.zoominfo.com/pricing). |
+| **2026-12-25** | **Meet Alfred** | Published **Unlimited** at **`$1,499/mo` billed annually** (`$17,988/yr`, previously quote-only) with unlimited seats, dedicated CSM, custom white label, and 10,000 Lead Finder results. |
+| **2026-12-20** | **ZoomInfo** | Exited quote-only pricing with **GTM One Starter** (`Starting at $3K per year`, unlimited users, dual credit pools, Chorus, pay-once-per-record). |
+| **2026-12-20** | **Snov.io** | Raised standard list prices **`+8.3%` to `+25.6%`** (Starter `$39 -> $49/mo` or `$36.75/mo` annual, `1,500` credits, unlimited warm-ups; A/B testing & sentiment remain Pro S+). |
+| **2026-12-20** | **Valley** | Cut entry pricing **`-70.2%`** from `$500/mo` to **`$149/mo`** with a 7-day money-back guarantee; Studios at `$1,000/mo + $50/reply`. |
+| **2026-12-20** | **Lindy** | Raised entry pricing **`+66.7%`** from `$29.99/mo` to **`$49.99/mo`**. |
+| **2026-12-13** | **Clay** | Launched **`$50/mo`** monthly-only **Flex** entry tier (`3,000` Actions + `500` Data Credits, no signals/CRM/webhooks) below Launch (`$167/$185`). |
+| **2026-12-13** | **Evaboot** | Replaced named Starter/Grow/Scale tiers with a 9-stop `100–200K` credit slider and launched annual billing (2 months free; `$7.50/mo` entry annual equivalent). |
 | **2026-12-06** | **Saleshandy** | Added quarterly billing options and per-user / per-mailbox add-on pricing (`$8`, `$17`, `$30`, `$72`, `$89`, `$90`, `$107`) to [`saleshandy.com/pricing/`](https://www.saleshandy.com/pricing/). |
 | **2026-12-03** | **La Growth Machine** | Removed the 3-identity cap on Basic, raised free teammates on Basic to 25 (matching Pro), and made active campaigns unlimited across all paid tiers. |
 | **2026-12-02** | **Reply.io** | Launched new **Agency Core** plan starting from `$210/mo` (multi-workspace, unlimited clients/users/mailboxes) alongside `$6/mo` mailbox add-ons. |
 | **2026-11-27** | **Apollo** | Moved the **Organization** tier from a published `$119/seat/mo` (3-seat minimum) to **Custom Pricing (Annual Only, Talk to Sales)**. |
 | **2026-11-27** | **bravabase** | Moved to per-sender pricing (`$99/mo` or `$79/mo` yearly for 1 LinkedIn sender + 3 BYO email mailboxes + unlimited free team seats + unlimited Discovery agents; extra senders `+$69/mo` or `+$59/mo` yearly; top-ups `$39 / 1,000` non-expiring credits). |
 | **2026-11-23** | **Expandi** | Replaced legacy Business/Agency plans with 5-tier per-account volume pricing: Solo (`$99/$79`), Studio 2–10 (`$89/$69`), Launch 11–24 (`$79/$59`), Growth 25–50 (`$69/$49`), Agency+ (50+, custom). |
-| **2026-11-23** | **Valley** | Discontinued legacy Starter, Plus, and Growth tiers plus the 7-day free trial; standardized on `$500/mo` first seat (`+$200/mo` per additional seat) with guided onboarding. |
-| **2026-11-20** | **ZoomInfo** | Retired named Sales tiers (Professional / Copilot Advanced / Copilot Enterprise) on [`zoominfo.com/pricing`](https://www.zoominfo.com/pricing) in favor of custom use-case packages (still quote-only). |
+| **2026-11-23** | **Valley** | Discontinued legacy Starter, Plus, and Growth tiers plus the 7-day free trial; standardized on `$500/mo` first seat (`+$200/mo` per additional seat) with guided onboarding *(superseded 20 Dec by `$149/mo`)*. |
+| **2026-11-20** | **ZoomInfo** | Retired named Sales tiers (Professional / Copilot Advanced / Copilot Enterprise) on [`zoominfo.com/pricing`](https://www.zoominfo.com/pricing) in favor of custom use-case packages *(superseded 20 Dec by `GTM One`)*. |
 
 ---
 
-## Daily Snapshot Log (2026-11-19 to 2026-12-08)
+## Daily Snapshot Log (2026-11-19 to 2026-12-25)
+
+### 2026-12-25
+- **ZoomInfo** ([pricing](https://www.zoominfo.com/pricing)) — Published **GTM One Pro** (`Starting at $10K per year`, Recommended) between Starter (`$3K/yr`, unlimited users) and custom Enterprise, adding discounted credit pricing, CRM enrichment credits, and scaled workflow credits. Verified live after Dec 24 DNS outage recovery.
+- **Meet Alfred** ([pricing](https://meetalfred.com/pricing)) — Published **Unlimited** at `$1,499/mo` billed annually (`$17,988/yr`, previously custom/quote-only), including unlimited seats, white-glove onboarding, dedicated success manager, 24/7 priority support, custom white label, and `10,000` Lead Finder results.
+
+### 2026-12-22
+- **ZoomInfo** ([pricing](https://www.zoominfo.com/pricing)) — Brief removal of the `$10K/yr` preview token before GTM One Pro launched permanently on Dec 25.
+
+### 2026-12-20
+- **ZoomInfo** ([pricing](https://www.zoominfo.com/pricing)) — Replaced custom zero-price packages page with **GTM One Starter** (`Starting at $3K per year`, unlimited users, dual credit pools, Chorus, pay-once-per-record) and custom Enterprise.
+- **Snov.io** ([pricing](https://snov.io/pricing)) — Raised standard list prices `+8.3%` to `+25.6%` (Starter `$39 -> $49/mo` or `$36.75/mo` annual, `1,500` credits, unlimited warm-ups; A/B testing & reply sentiment remain Pro S+).
+- **Valley** ([pricing](https://www.joinvalley.co/pricing)) — Cut entry pricing `-70.2%` from `$500/mo` to `$149/mo` with a 7-day money-back guarantee; Studios priced at `$1,000/mo + $50/reply`.
+- **LinkedIn Premium** ([pricing](https://premium.linkedin.com/small-business/business)) — Added quarterly billing display (`$179.97/qtr`) alongside monthly and annual regional pricing.
+- **Lindy** ([pricing](https://www.lindy.ai/pricing)) — Raised entry plan `+66.7%` from `$29.99/mo` to `$49.99/mo`.
+
+### 2026-12-13
+- **Clay** ([pricing](https://www.clay.com/pricing)) — Launched `$50/mo` monthly-only **Flex** entry tier (`3,000` Actions + `500` Data Credits, no signals/CRM/webhooks) below Launch (`$167/$185`).
+- **Evaboot** ([pricing](https://evaboot.com/pricing)) — Replaced named Starter/Grow/Scale plans with a 9-stop `100–200K` credit slider and launched annual billing (`2 months free`; `$90/yr` to `$16,990/yr`).
+- **Reply.io** ([pricing](https://reply.io/pricing/)) — Launched holiday promos `MERRY30` (`-30%` annual Email Volume / Multichannel) and `MERRY20` (`-20%` annual Jason AI SDR); `$210` Agency Core token left main pricing page.
+- **Calendly** ([pricing](https://calendly.com/pricing)) — Added explicit invoice-billing minimums (`$5,000` Standard/Teams, `$15,000` Enterprise) to pricing FAQ.
 
 ### 2026-12-06
 - **Gojiberry** ([pricing](https://gojiberry.ai/pricing)) — BFCM 40% off promo (`$59.40/mo`) ended; Pro returned to `$99/mo` standard list (`$79.20/mo` billed annually).

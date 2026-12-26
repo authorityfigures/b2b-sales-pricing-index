@@ -73,11 +73,11 @@ const VENDOR_SPECS = {
   },
   ZoomInfo: {
     category: CATEGORIES.DATABASES,
-    quote_only: true,
+    quote_only: false,
     has_free_plan_or_trial: true,
-    monthly: null,
-    annual: null,
-    verifyTokens: ['no published dollar prices'],
+    monthly: null, // Annual-only floor ($3K/yr Starter, $10K/yr Pro)
+    annual: 250, // $3,000 / 12 (GTM One Starter floor, unlimited users)
+    verifyTokens: ['$3K per year', '$10K per year'],
     analysis_url: 'https://bravabase.ai/compare/zoominfo-pricing/',
   },
   Lusha: {
@@ -751,6 +751,16 @@ const IGNORED_SNAPSHOT_EVENTS = new Set([
   '2026-12-08|Fin', // Reversion of Dec 6 $30 -> $65 A/B crawl flicker
   '2026-12-13|Donna', // $12 token is "Donna raises $12 million in Series A" banner, not a plan price; Donna remains quote-only
   '2026-12-13|La Growth Machine', // $3,000 non-pricing copy removed; EUR/USD plan rates unchanged
+  '2026-12-20|Fin', // Early Stage calculator toggle flip ($65 -> $30); reverted Dec 22
+  '2026-12-20|Dux-Soup', // Unit label text only; list prices unchanged
+  '2026-12-20|n8n', // Euro marketing/calculator tokens; tier prices unchanged
+  '2026-12-20|ChatGPT', // $100/$200 tokens extracted from an example prompt table, not plan changes
+  '2026-12-20|Mailshake', // Unit label text only; list prices unchanged
+  '2026-12-20|Apify', // Dynamic testimonial/usage counter token flicker
+  '2026-12-21|Apify', // Dynamic testimonial/usage counter token flicker
+  '2026-12-22|Fin', // Reversion of Dec 20 Early Stage calculator toggle ($30 -> $65)
+  '2026-12-22|Saleshandy', // Collapsed accordion/unit labels; Dec 23 live check confirmed prices unchanged
+  '2026-12-22|Apify', // Reversion of Dec 21 dynamic token flicker
 ]);
 
 const CURATED_EVENT_NOTES = {
@@ -814,7 +824,48 @@ const CURATED_EVENT_NOTES = {
     'Launched year-one holiday promos MERRY30 (-30% annual Email Volume from $35/user/mo & Multichannel $63/user/mo) and MERRY20 (-20% annual Jason AI SDR from $400/mo); standard list rates unchanged; $210 Agency Core token left main pricing page.',
   '2026-12-13|Calendly':
     'Added explicit invoice-billing minimums to live pricing FAQ ($5,000 Standard/Teams, $15,000 Enterprise); seat list prices unchanged.',
+  '2026-12-20|ZoomInfo':
+    'Replaced custom zero-price packages page with GTM One Starter ("Starting at $3K per year", unlimited users, dual credit pools, Chorus, pay-once-per-record) and custom Enterprise; brief $10K preview removed Dec 22 before re-launching as Pro on Dec 25.',
+  '2026-12-20|Snov.io':
+    'Raised standard list prices +8.3% to +25.6% (Starter $39 -> $49/mo or $36.75/mo annual, 1,500 credits, unlimited warm-ups; A/B testing & reply sentiment remain Pro S+).',
+  '2026-12-20|Valley':
+    'Cut entry pricing -70.2% from $500/mo to $149/mo with a 7-day money-back guarantee; Studios priced at $1,000/mo + $50/reply.',
+  '2026-12-20|LinkedIn Premium':
+    'Added quarterly billing display ($179.97/qtr) alongside monthly and annual regional plan pricing.',
+  '2026-12-20|Lindy':
+    'Raised entry plan +66.7% from $29.99/mo to $49.99/mo.',
+  '2026-12-22|ZoomInfo':
+    'Temporary removal of the $10K/yr preview token from zoominfo.com/pricing before GTM One Pro launched permanently on Dec 25.',
 };
+
+const CURATED_EXTRA_EVENTS = [
+  {
+    date: '2026-12-25',
+    vendor: 'ZoomInfo',
+    pricing_url: 'https://www.zoominfo.com/pricing',
+    changes: {
+      added: ['$10K'],
+      removed: [],
+      units_added: [],
+      units_removed: [],
+      raw_summary: 'ZoomInfo: GTM One Pro ("Starting at $10K per year") published as Recommended middle tier',
+    },
+    note: 'Published GTM One Pro ("Starting at $10K per year") as the Recommended middle tier between Starter ($3K/yr) and custom Enterprise, with unlimited users, discounted credit pricing, CRM enrichment credits, and scaled workflow credits. Verified live Dec 25 after Dec 24 DNS outage recovery.',
+  },
+  {
+    date: '2026-12-25',
+    vendor: 'Meet Alfred',
+    pricing_url: 'https://meetalfred.com/pricing',
+    changes: {
+      added: ['$1,499'],
+      removed: [],
+      units_added: [],
+      units_removed: [],
+      raw_summary: 'Meet Alfred: Unlimited tier published at $1,499/mo billed annually ($17,988/yr)',
+    },
+    note: 'Published Unlimited tier at $1,499/mo billed annually ($17,988/yr, previously custom/quote-only), including unlimited seats, white-glove onboarding, dedicated success manager, 24/7 priority support, custom white label, and 10,000 Lead Finder results. LinkedIn Only ($39/$59), Multi-Channel ($49/$69), and Agency ($59/$79) unchanged. Verified live Dec 25 after Dec 24 DNS outage recovery.',
+  },
+];
 
 function cleanFact(text) {
   return String(text || '')
@@ -985,6 +1036,7 @@ function buildPriceChanges(sourceDir) {
     for (const item of snap.changed || []) {
       const key = `${date}|${item.vendor}`;
       if (IGNORED_SNAPSHOT_EVENTS.has(key)) continue;
+      if (typeof item.summary === 'string' && item.summary.toLowerCase().includes('readable again')) continue;
 
       events.push({
         date,
@@ -1001,6 +1053,11 @@ function buildPriceChanges(sourceDir) {
       });
     }
   }
+
+  for (const extra of CURATED_EXTRA_EVENTS) {
+    events.push(extra);
+  }
+  events.sort((a, b) => a.date.localeCompare(b.date));
 
   return { events, snapshotCount: files.length, snapshotRange: [files[0], files[files.length - 1]] };
 }
