@@ -96,10 +96,10 @@ console.log(`Quote-only vendors (${quoteOnly.length}/${vendors.length}):`, quote
 | **Hunter** | $49 | $34 | +44.1% | Yes | 2026-12-22 | [Pricing](https://hunter.io/pricing) · [Deep Dive](https://bravabase.ai/compare/hunter-io-pricing/) |
 | **Kaspr** | $65 | $49 | +32.7% | Yes | 2026-11-25 | [Pricing](https://www.kaspr.io/pricing) |
 | **Lead411** | $49 | $40.83 | +20.0% | Yes | 2026-11-16 | [Pricing](https://www.lead411.com/pricing/) |
-| **Lusha** | $49.90 | $37.43 | +33.3% | Yes | 2026-12-07 | [Pricing](https://www.lusha.com/pricing/) |
+| **Lusha** | $49.90 | $37.43 | +33.3% | Yes | 2026-12-08 | [Pricing](https://www.lusha.com/pricing/) |
 | **RocketReach** | $69 | $33.25 | +107.5% | Yes | 2026-12-25 | [Pricing](https://rocketreach.co/pricing) · [Deep Dive](https://bravabase.ai/compare/rocketreach-pricing/) |
 | **SalesIntel** | Quote-only | Quote-only | — | No | 2026-11-16 | [Pricing](https://salesintel.io/pricing/) |
-| **Seamless.AI** | Quote-only | Quote-only | — | Yes | 2026-11-16 | [Pricing](https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types) |
+| **Seamless.AI** | Quote-only | Quote-only | — | Yes | 2026-12-08 | [Pricing](https://seamless.ai/customers/education/articles/seamless-ai-credit-and-license-types) |
 | **SignalHire** | $49 | $39.08 | +25.4% | Yes | 2026-12-07 | [Pricing](https://www.signalhire.com/pricing) · [Deep Dive](https://bravabase.ai/compare/signalhire-review/) |
 | **UpLead** | $99 | $74 | +33.8% | Yes | 2026-12-07 | [Pricing](https://www.uplead.com/pricing/) · [Deep Dive](https://bravabase.ai/compare/uplead-review/) |
 | **ZoomInfo** | — *(annual only)* | $250 *(from $3K/yr)* | — | Yes | 2026-12-25 | [Pricing](https://www.zoominfo.com/pricing) · [Deep Dive](https://bravabase.ai/compare/zoominfo-pricing/) |
@@ -111,7 +111,7 @@ console.log(`Quote-only vendors (${quoteOnly.length}/${vendors.length}):`, quote
 | Vendor | Sub-Category | Entry (Monthly) | Entry (Annual /mo) | Monthly Tax | Free / Trial | Checked | Links |
 | :--- | :--- | ---: | ---: | ---: | :---: | :---: | :--- |
 | **Instantly** | Cold Email | $47 | $37.60 | +25.0% | Yes | 2026-12-03 | [Pricing](https://instantly.ai/pricing) · [Deep Dive](https://bravabase.ai/compare/instantly-pricing/) |
-| **lemlist** | Cold Email / Multichannel | $69 | $55 | +25.5% | Yes | 2026-12-06 | [Pricing](https://www.lemlist.com/pricing) · [Deep Dive](https://bravabase.ai/compare/bravabase-vs-lemlist/) |
+| **lemlist** | Cold Email / Multichannel | $69 | $55 | +25.5% | Yes | 2026-12-08 | [Pricing](https://www.lemlist.com/pricing) · [Deep Dive](https://bravabase.ai/compare/bravabase-vs-lemlist/) |
 | **Mailshake** | Cold Email | $29 | $25 | +16.0% | No | 2026-12-20 | [Pricing](https://mailshake.com/pricing/) |
 | **Outreach** | Sales Engagement | Quote-only | Quote-only | — | No | 2026-11-13 | [Pricing](https://www.outreach.ai/pricing) |
 | **Reply.io** | Cold Email / Multichannel | $59 | $49 | +20.4% | Yes | 2026-12-13 | [Pricing](https://reply.io/pricing/) · [Deep Dive](https://bravabase.ai/compare/reply-io-pricing/) |
