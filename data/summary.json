@@ -2,31 +2,30 @@
   "title": "2026 B2B Sales & GTM Software Pricing Open Dataset",
   "maintained_by": "bravabase.ai",
   "license": "CC-BY-4.0",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-26",
   "study_url": "https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026",
   "interactive_index_url": "https://bravabase.ai/tools/sales-tool-pricing-index/",
   "stack_calculator_url": "https://bravabase.ai/tools/outbound-stack-cost-calculator/",
   "audit_window": {
     "start": "2026-11-12",
-    "end": "2026-12-23",
-    "daily_snapshots_analyzed": 21,
-    "observed_price_change_events": 46
+    "end": "2026-12-26",
+    "daily_snapshots_analyzed": 24,
+    "observed_price_change_events": 39
   },
   "headline_metrics": {
     "vendors_tracked": 73,
-    "usd_priced_vendors": 56,
+    "usd_priced_vendors": 57,
     "usd_entry_range_monthly_equiv": {
       "min_usd": 7.5,
       "max_usd": 3333.33
     },
     "quote_wall": {
-      "quote_only_count": 11,
-      "quote_only_rate_pct": 15.1,
+      "quote_only_count": 10,
+      "quote_only_rate_pct": 13.7,
       "quote_only_vendors": [
         "Cognism",
         "SalesIntel",
         "Seamless.AI",
-        "ZoomInfo",
         "Outreach",
         "Qualified",
         "6sense",
@@ -128,12 +127,12 @@
     },
     "Contact Databases & Enrichment": {
       "vendors_audited": 14,
-      "quote_only_count": 4,
-      "quote_only_pct": 28.6,
-      "usd_priced_count": 10,
-      "median_lowest_entry_usd": 39.04,
+      "quote_only_count": 3,
+      "quote_only_pct": 21.4,
+      "usd_priced_count": 11,
+      "median_lowest_entry_usd": 39.08,
       "min_entry_usd": 7.5,
-      "max_entry_usd": 74
+      "max_entry_usd": 250
     },
     "AI SDRs & AI Sales Agents": {
       "vendors_audited": 8,

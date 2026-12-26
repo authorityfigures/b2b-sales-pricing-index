@@ -659,24 +659,7 @@
       "units_removed": [],
       "raw_summary": "ZoomInfo: $3K still shown; $10K new"
     },
-    "note": "ZoomInfo: $3K still shown; $10K new"
-  },
-  {
-    "date": "2026-12-20",
-    "vendor": "Fin",
-    "pricing_url": "https://fin.ai/pricing",
-    "changes": {
-      "added": [
-        "$30"
-      ],
-      "removed": [
-        "$65"
-      ],
-      "units_added": [],
-      "units_removed": [],
-      "raw_summary": "Fin: $0.99, $19, $10M, $1.99 and 9 more still shown; $65 gone; $30 new"
-    },
-    "note": "Fin: $0.99, $19, $10M, $1.99 and 9 more still shown; $65 gone; $30 new"
+    "note": "Replaced custom zero-price packages page with GTM One Starter (\"Starting at $3K per year\", unlimited users, dual credit pools, Chorus, pay-once-per-record) and custom Enterprise; brief $10K preview removed Dec 22 before re-launching as Pro on Dec 25."
   },
   {
     "date": "2026-12-20",
@@ -709,23 +692,7 @@
       "units_removed": [],
       "raw_summary": "Snov.io: $69, $49, $12, $5 and 7 more still shown; $29, $39, $74, $99, $117, $189, $297, $369, $738 gone; $36.75, $36, $147, $89, $357, $119, $219, $419, $799 new"
     },
-    "note": "Snov.io: $69, $49, $12, $5 and 7 more still shown; $29, $39, $74, $99, $117, $189, $297, $369, $738 gone; $36.75, $36, $147, $89, $357, $119, $219, $419, $799 new"
-  },
-  {
-    "date": "2026-12-20",
-    "vendor": "Dux-Soup",
-    "pricing_url": "https://www.dux-soup.com/pricing",
-    "changes": {
-      "added": [],
-      "removed": [],
-      "units_added": [
-        "per seat",
-        "per month"
-      ],
-      "units_removed": [],
-      "raw_summary": "Dux-Soup: $55, €49, €36, $41.25 and 2 more still shown; units new: per seat, per month"
-    },
-    "note": "Dux-Soup: $55, €49, €36, $41.25 and 2 more still shown; units new: per seat, per month"
+    "note": "Raised standard list prices +8.3% to +25.6% (Starter $39 -> $49/mo or $36.75/mo annual, 1,500 credits, unlimited warm-ups; A/B testing & reply sentiment remain Pro S+)."
   },
   {
     "date": "2026-12-20",
@@ -748,7 +715,7 @@
       ],
       "raw_summary": "Valley: $200, $500, $1,499 gone; $149, $1,000, $50 new; units gone: per seat"
     },
-    "note": "Valley: $200, $500, $1,499 gone; $149, $1,000, $50 new; units gone: per seat"
+    "note": "Cut entry pricing -70.2% from $500/mo to $149/mo with a 7-day money-back guarantee; Studios priced at $1,000/mo + $50/reply."
   },
   {
     "date": "2026-12-20",
@@ -772,7 +739,7 @@
       "units_removed": [],
       "raw_summary": "LinkedIn Premium: $69.99, $539.88, A$74.99, A$599.89 and 14 more still shown; €695.87, $917.98 gone; $179.97, A$191.97, C$191.97, €134, £128.98, $917.88, €695 new"
     },
-    "note": "LinkedIn Premium: $69.99, $539.88, A$74.99, A$599.89 and 14 more still shown; €695.87, $917.98 gone; $179.97, A$191.97, C$191.97, €134, £128.98, $917.88, €695 new"
+    "note": "Added quarterly billing display ($179.97/qtr) alongside monthly and annual regional plan pricing."
   },
   {
     "date": "2026-12-20",
@@ -789,108 +756,7 @@
       "units_removed": [],
       "raw_summary": "Lindy: $50, $0, $10 still shown; $29.99 gone; $49.99 new"
     },
-    "note": "Lindy: $50, $0, $10 still shown; $29.99 gone; $49.99 new"
-  },
-  {
-    "date": "2026-12-20",
-    "vendor": "n8n",
-    "pricing_url": "https://n8n.io/pricing/",
-    "changes": {
-      "added": [
-        "€2",
-        "€5",
-        "€6",
-        "€0",
-        "€7"
-      ],
-      "removed": [],
-      "units_added": [],
-      "units_removed": [],
-      "raw_summary": "n8n: €20, €50, €667 still shown; €2, €5, €6, €0, €7 new"
-    },
-    "note": "n8n: €20, €50, €667 still shown; €2, €5, €6, €0, €7 new"
-  },
-  {
-    "date": "2026-12-20",
-    "vendor": "ChatGPT",
-    "pricing_url": "https://chatgpt.com/pricing",
-    "changes": {
-      "added": [
-        "$0",
-        "$8",
-        "$20",
-        "$100",
-        "$500",
-        "$200"
-      ],
-      "removed": [],
-      "units_added": [],
-      "units_removed": [],
-      "raw_summary": "ChatGPT: $0, $8, $20, $100, $500, $200 new"
-    },
-    "note": "ChatGPT: $0, $8, $20, $100, $500, $200 new"
-  },
-  {
-    "date": "2026-12-20",
-    "vendor": "Mailshake",
-    "pricing_url": "https://mailshake.com/pricing/",
-    "changes": {
-      "added": [],
-      "removed": [],
-      "units_added": [],
-      "units_removed": [
-        "per account"
-      ],
-      "raw_summary": "Mailshake: $29, $49, $99, $19 and 1 more still shown; units gone: per account"
-    },
-    "note": "Mailshake: $29, $49, $99, $19 and 1 more still shown; units gone: per account"
-  },
-  {
-    "date": "2026-12-20",
-    "vendor": "Apify",
-    "pricing_url": "https://apify.com/pricing",
-    "changes": {
-      "added": [
-        "$1.9M",
-        "$0.15",
-        "$0.1",
-        "$1,000",
-        "$5,000",
-        "$20",
-        "$200"
-      ],
-      "removed": [
-        "$1.25",
-        "$1.5",
-        "$2M"
-      ],
-      "units_added": [],
-      "units_removed": [],
-      "raw_summary": "Apify: $3K, $0, $5, $19 and 27 more still shown; $1.25, $1.5, $2M gone; $1.9M, $0.15, $0.1, $1,000, $5,000, $20, $200 new"
-    },
-    "note": "Apify: $3K, $0, $5, $19 and 27 more still shown; $1.25, $1.5, $2M gone; $1.9M, $0.15, $0.1, $1,000, $5,000, $20, $200 new"
-  },
-  {
-    "date": "2026-12-21",
-    "vendor": "Apify",
-    "pricing_url": "https://apify.com/pricing",
-    "changes": {
-      "added": [
-        "$2.7",
-        "$1.5",
-        "$23",
-        "$5M"
-      ],
-      "removed": [
-        "$2.3",
-        "$20",
-        "$200"
-      ],
-      "units_added": [],
-      "units_removed": [],
-      "raw_summary": "Apify: $1.9M, $3K, $0, $5 and 31 more still shown; $2.3, $20, $200 gone; $2.7, $1.5, $23, $5M new"
-    },
-    "note": "Apify: $1.9M, $3K, $0, $5 and 31 more still shown; $2.3, $20, $200 gone; $2.7, $1.5, $23, $5M new"
+    "note": "Raised entry plan +66.7% from $29.99/mo to $49.99/mo."
   },
   {
     "date": "2026-12-22",
@@ -905,71 +771,67 @@
       "units_removed": [],
       "raw_summary": "ZoomInfo: $3K still shown; $10K gone"
     },
-    "note": "ZoomInfo: $3K still shown; $10K gone"
+    "note": "Temporary removal of the $10K/yr preview token from zoominfo.com/pricing before GTM One Pro launched permanently on Dec 25."
   },
   {
-    "date": "2026-12-22",
-    "vendor": "Fin",
-    "pricing_url": "https://fin.ai/pricing",
+    "date": "2026-12-25",
+    "vendor": "ZoomInfo",
+    "pricing_url": "https://www.zoominfo.com/pricing",
     "changes": {
       "added": [
-        "$65"
+        "$10K"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "ZoomInfo: GTM One Pro (\"Starting at $10K per year\") published as Recommended middle tier"
+    },
+    "note": "Published GTM One Pro (\"Starting at $10K per year\") as the Recommended middle tier between Starter ($3K/yr) and custom Enterprise, with unlimited users, discounted credit pricing, CRM enrichment credits, and scaled workflow credits. Verified live Dec 25 after Dec 24 DNS outage recovery."
+  },
+  {
+    "date": "2026-12-25",
+    "vendor": "Meet Alfred",
+    "pricing_url": "https://meetalfred.com/pricing",
+    "changes": {
+      "added": [
+        "$1,499"
+      ],
+      "removed": [],
+      "units_added": [],
+      "units_removed": [],
+      "raw_summary": "Meet Alfred: Unlimited tier published at $1,499/mo billed annually ($17,988/yr)"
+    },
+    "note": "Published Unlimited tier at $1,499/mo billed annually ($17,988/yr, previously custom/quote-only), including unlimited seats, white-glove onboarding, dedicated success manager, 24/7 priority support, custom white label, and 10,000 Lead Finder results. LinkedIn Only ($39/$59), Multi-Channel ($49/$69), and Agency ($59/$79) unchanged. Verified live Dec 25 after Dec 24 DNS outage recovery."
+  },
+  {
+    "date": "2026-12-26",
+    "vendor": "Reply.io",
+    "pricing_url": "https://reply.io/pricing/",
+    "changes": {
+      "added": [
+        "$210"
       ],
       "removed": [
-        "$30"
+        "$35",
+        "$63",
+        "$176",
+        "$212",
+        "$248",
+        "$320",
+        "$400",
+        "$572",
+        "$932",
+        "$1,652",
+        "$1,920",
+        "$2,400",
+        "$3,236",
+        "$3,600",
+        "$7,200"
       ],
       "units_added": [],
       "units_removed": [],
-      "raw_summary": "Fin: $0.99, $19, $10M, $1.99 and 9 more still shown; $30 gone; $65 new"
+      "raw_summary": "Reply.io: $49, $69, $29, $89 and 34 more still shown; $35, $63, $176, $212, $248, $320, $400, $572, $932, $1,652, $1,920, $2,400, $3,236, $3,600, $7,200 gone; $210 new"
     },
-    "note": "Fin: $0.99, $19, $10M, $1.99 and 9 more still shown; $30 gone; $65 new"
-  },
-  {
-    "date": "2026-12-22",
-    "vendor": "Saleshandy",
-    "pricing_url": "https://www.saleshandy.com/pricing/",
-    "changes": {
-      "added": [],
-      "removed": [
-        "$0",
-        "$2.99",
-        "$3.49",
-        "$3.99",
-        "$14",
-        "$408",
-        "$912",
-        "$1,788"
-      ],
-      "units_added": [],
-      "units_removed": [
-        "/mailbox",
-        "/yr",
-        "per month"
-      ],
-      "raw_summary": "Saleshandy: $41, $34, $99, $76 and 9 more still shown; $0, $2.99, $3.49, $3.99, $14, $408, $912, $1,788 gone; units gone: /mailbox, /yr, per month"
-    },
-    "note": "Saleshandy: $41, $34, $99, $76 and 9 more still shown; $0, $2.99, $3.49, $3.99, $14, $408, $912, $1,788 gone; units gone: /mailbox, /yr, per month"
-  },
-  {
-    "date": "2026-12-22",
-    "vendor": "Apify",
-    "pricing_url": "https://apify.com/pricing",
-    "changes": {
-      "added": [
-        "$2.3",
-        "$20",
-        "$200"
-      ],
-      "removed": [
-        "$1.5",
-        "$2.7",
-        "$5M",
-        "$23"
-      ],
-      "units_added": [],
-      "units_removed": [],
-      "raw_summary": "Apify: $1.9M, $3K, $0, $5 and 31 more still shown; $1.5, $2.7, $5M, $23 gone; $2.3, $20, $200 new"
-    },
-    "note": "Apify: $1.9M, $3K, $0, $5 and 31 more still shown; $1.5, $2.7, $5M, $23 gone; $2.3, $20, $200 new"
+    "note": "Holiday promos MERRY30 (-30%) and MERRY20 (-20%) ended ($35/$63/$400 discounted rates removed); standard list pricing ($49/$59 Email Volume, $89/$99 Multichannel, $500/$800 Jason AI SDR) restored and Agency Core (from $210/mo) returned to live /pricing/."
   }
 ]
