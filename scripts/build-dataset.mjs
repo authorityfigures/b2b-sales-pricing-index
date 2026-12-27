@@ -17,8 +17,11 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, '..');
 
 function parseArgs(argv) {
+  const defaultSourceDir = process.env.BRAVABASE_MARKETING_GROWTH_DIR
+    ? path.resolve(process.env.BRAVABASE_MARKETING_GROWTH_DIR)
+    : path.resolve(REPO_ROOT, '..', 'bravabase-marketing', 'growth');
   const args = {
-    sourceDir: '/home/antigravity/authorityfigures/bravabase-marketing/growth',
+    sourceDir: defaultSourceDir,
     outDir: path.join(REPO_ROOT, 'data'),
   };
   for (let i = 2; i < argv.length; i++) {
@@ -1286,4 +1289,9 @@ function main() {
   console.log(`  - summary.json: updated_at=${summary.updated_at}`);
 }
 
-main();
+export { parseArgs };
+
+const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isMain) {
+  main();
+}
