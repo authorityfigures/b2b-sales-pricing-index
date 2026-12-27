@@ -210,3 +210,132 @@ test('build-dataset.mjs parseArgs resolves BRAVABASE_MARKETING_GROWTH_DIR env va
     }
   }
 });
+
+/**
+ * Minimal zero-dependency JSON Schema Draft 2020-12 evaluator covering the
+ * keywords used in data/*.schema.json.
+ */
+function evaluateSchema(value, schema, rootSchema = schema, pointer = '$') {
+  const errors = [];
+  let node = schema;
+  if (node.$ref) {
+    const match = node.$ref.match(/^#\/\$defs\/(.+)$/);
+    if (!match || !rootSchema.$defs?.[match[1]]) {
+      errors.push(`${pointer}: unresolved $ref ${node.$ref}`);
+      return errors;
+    }
+    node = rootSchema.$defs[match[1]];
+  }
+
+  const allowedTypes = Array.isArray(node.type) ? node.type : node.type ? [node.type] : null;
+  if (allowedTypes) {
+    const matchesType = allowedTypes.some((t) => {
+      if (t === 'null') return value === null;
+      if (t === 'array') return Array.isArray(value);
+      if (t === 'object') return value !== null && typeof value === 'object' && !Array.isArray(value);
+      if (t === 'integer') return typeof value === 'number' && Number.isInteger(value);
+      if (t === 'number') return typeof value === 'number' && Number.isFinite(value);
+      return typeof value === t;
+    });
+    if (!matchesType) {
+      errors.push(`${pointer}: expected type ${allowedTypes.join('|')}, got ${value === null ? 'null' : Array.isArray(value) ? 'array' : typeof value}`);
+      return errors;
+    }
+  }
+
+  if (value === null) return errors;
+
+  if (node.enum && !node.enum.includes(value)) {
+    errors.push(`${pointer}: value "${value}" not in enum`);
+  }
+  if (typeof value === 'string') {
+    if (node.minLength !== undefined && value.length < node.minLength) {
+      errors.push(`${pointer}: string length ${value.length} < minLength ${node.minLength}`);
+    }
+    if (node.pattern && !new RegExp(node.pattern).test(value)) {
+      errors.push(`${pointer}: string "${value}" failed pattern ${node.pattern}`);
+    }
+  }
+  if (typeof value === 'number') {
+    if (node.minimum !== undefined && value < node.minimum) {
+      errors.push(`${pointer}: number ${value} < minimum ${node.minimum}`);
+    }
+    if (node.maximum !== undefined && value > node.maximum) {
+      errors.push(`${pointer}: number ${value} > maximum ${node.maximum}`);
+    }
+  }
+  if (Array.isArray(value)) {
+    if (node.minItems !== undefined && value.length < node.minItems) {
+      errors.push(`${pointer}: array length ${value.length} < minItems ${node.minItems}`);
+    }
+    if (node.items) {
+      value.forEach((item, idx) => {
+        errors.push(...evaluateSchema(item, node.items, rootSchema, `${pointer}[${idx}]`));
+      });
+    }
+  } else if (typeof value === 'object') {
+    for (const reqKey of node.required || []) {
+      if (!(reqKey in value)) {
+        errors.push(`${pointer}: missing required property "${reqKey}"`);
+      }
+    }
+    const props = node.properties || {};
+    for (const [k, v] of Object.entries(value)) {
+      if (k in props) {
+        errors.push(...evaluateSchema(v, props[k], rootSchema, `${pointer}.${k}`));
+      } else if (node.additionalProperties === false) {
+        errors.push(`${pointer}: unexpected additional property "${k}"`);
+      } else if (node.additionalProperties && typeof node.additionalProperties === 'object') {
+        errors.push(...evaluateSchema(v, node.additionalProperties, rootSchema, `${pointer}.${k}`));
+      }
+    }
+  }
+  return errors;
+}
+
+test('JSON Schema Draft 2020-12 files validate live data/*.json and reject malformed records', () => {
+  const pairs = [
+    ['vendors.json', 'vendors.schema.json'],
+    ['price-changes.json', 'price-changes.schema.json'],
+    ['summary.json', 'summary.schema.json'],
+  ];
+
+  for (const [dataFile, schemaFile] of pairs) {
+    const schema = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', schemaFile), 'utf8'));
+    const data = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', dataFile), 'utf8'));
+    assert.equal(schema.$schema, 'https://json-schema.org/draft/2020-12/schema', `${schemaFile} must declare Draft 2020-12`);
+    const errs = evaluateSchema(data, schema);
+    assert.deepEqual(errs, [], `${dataFile} failed ${schemaFile}: ${errs.slice(0, 5).join('; ')}`);
+  }
+
+  // Negative checks: invalid mutations must fail each schema
+  const vendorsSchema = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'vendors.schema.json'), 'utf8'));
+  const vendors = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'vendors.json'), 'utf8'));
+  const badVendor = [{ ...vendors[0], last_checked: 'not-a-date', unknown_field: 1 }];
+  const vendorErrs = evaluateSchema(badVendor, vendorsSchema);
+  assert.ok(vendorErrs.some((e) => e.includes('last_checked')));
+  assert.ok(vendorErrs.some((e) => e.includes('unknown_field')));
+
+  const changesSchema = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'price-changes.schema.json'), 'utf8'));
+  const changes = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'price-changes.json'), 'utf8'));
+  const badChange = [{ ...changes[0], changes: { ...changes[0].changes, added: [123] } }];
+  assert.ok(evaluateSchema(badChange, changesSchema).some((e) => e.includes('.changes.added[0]')));
+
+  const summarySchema = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'summary.schema.json'), 'utf8'));
+  const summary = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'summary.json'), 'utf8'));
+  const badSummary = { ...summary, headline_metrics: { ...summary.headline_metrics, vendors_tracked: '73' } };
+  assert.ok(evaluateSchema(badSummary, summarySchema).some((e) => e.includes('vendors_tracked')));
+});
+
+test('package.json and validate.yml expose validate and test commands cleanly', () => {
+  const pkg = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'package.json'), 'utf8'));
+  assert.equal(pkg.private, false);
+  assert.equal(pkg.scripts.validate, 'node scripts/validate.mjs');
+  assert.equal(pkg.scripts.test, 'node --test scripts/validate.test.mjs');
+
+  const wf = fs.readFileSync(path.join(REPO_ROOT, '.github/workflows/validate.yml'), 'utf8');
+  assert.match(wf, /contents:\s*read/);
+  assert.match(wf, /node scripts\/validate\.mjs/);
+  assert.match(wf, /node --test scripts\/validate\.test\.mjs/);
+});
+
