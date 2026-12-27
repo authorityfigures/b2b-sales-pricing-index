@@ -1,0 +1,21 @@
+{
+  "name": "b2b-sales-pricing-index",
+  "version": "1.0.0",
+  "description": "Open CC-BY-4.0 dataset tracking B2B sales and GTM software pricing, monthly markups, and verified price changes.",
+  "private": false,
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/authorityfigures/b2b-sales-pricing-index.git"
+  },
+  "homepage": "https://bravabase.ai/tools/sales-tool-pricing-index/",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test scripts/validate.test.mjs",
+    "build": "node scripts/build-dataset.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

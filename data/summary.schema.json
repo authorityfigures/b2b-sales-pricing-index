@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/authorityfigures/b2b-sales-pricing-index/blob/main/data/summary.schema.json",
+  "title": "B2B Sales & GTM Pricing Dataset Summary",
+  "description": "Headline metrics, audit window, worked outbound stack totals, and category aggregates computed from vendors.json and price-changes.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "maintained_by",
+    "license",
+    "updated_at",
+    "study_url",
+    "interactive_index_url",
+    "stack_calculator_url",
+    "audit_window",
+    "headline_metrics",
+    "categories"
+  ],
+  "$defs": {
+    "isoDate": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "markupExtreme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vendor", "markup_pct"],
+      "properties": {
+        "vendor": { "type": "string", "minLength": 1 },
+        "markup_pct": { "type": "number", "minimum": 0 }
+      }
+    },
+    "workedStack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["components", "reps_1_annual", "reps_5_annual", "reps_25_annual"],
+      "properties": {
+        "components": { "type": "string", "minLength": 1 },
+        "reps_1_annual": { "type": "number", "minimum": 0 },
+        "reps_1_monthly_annualized": { "type": "number", "minimum": 0 },
+        "reps_5_annual": { "type": "number", "minimum": 0 },
+        "reps_5_monthly_annualized": { "type": "number", "minimum": 0 },
+        "reps_25_annual": { "type": "number", "minimum": 0 },
+        "reps_25_monthly_annualized": { "type": "number", "minimum": 0 }
+      }
+    },
+    "categorySummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vendors_audited",
+        "quote_only_count",
+        "quote_only_pct",
+        "usd_priced_count",
+        "median_lowest_entry_usd",
+        "min_entry_usd",
+        "max_entry_usd"
+      ],
+      "properties": {
+        "vendors_audited": { "type": "integer", "minimum": 1 },
+        "quote_only_count": { "type": "integer", "minimum": 0 },
+        "quote_only_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "usd_priced_count": { "type": "integer", "minimum": 0 },
+        "median_lowest_entry_usd": { "type": ["number", "null"], "minimum": 0 },
+        "min_entry_usd": { "type": ["number", "null"], "minimum": 0 },
+        "max_entry_usd": { "type": ["number", "null"], "minimum": 0 }
+      }
+    }
+  },
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "maintained_by": { "type": "string", "minLength": 1 },
+    "license": { "type": "string", "minLength": 1 },
+    "updated_at": { "$ref": "#/$defs/isoDate" },
+    "study_url": { "$ref": "#/$defs/httpsUrl" },
+    "interactive_index_url": { "$ref": "#/$defs/httpsUrl" },
+    "stack_calculator_url": { "$ref": "#/$defs/httpsUrl" },
+    "audit_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start", "end", "daily_snapshots_analyzed", "observed_price_change_events"],
+      "properties": {
+        "start": { "$ref": "#/$defs/isoDate" },
+        "end": { "$ref": "#/$defs/isoDate" },
+        "daily_snapshots_analyzed": { "type": "integer", "minimum": 1 },
+        "observed_price_change_events": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "headline_metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vendors_tracked",
+        "usd_priced_vendors",
+        "usd_entry_range_monthly_equiv",
+        "quote_wall",
+        "monthly_tax",
+        "unit_cost_spread",
+        "worked_outbound_stacks_annual_usd"
+      ],
+      "properties": {
+        "vendors_tracked": { "type": "integer", "minimum": 1 },
+        "usd_priced_vendors": { "type": "integer", "minimum": 0 },
+        "usd_entry_range_monthly_equiv": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min_usd", "max_usd"],
+          "properties": {
+            "min_usd": { "type": "number", "minimum": 0 },
+            "max_usd": { "type": "number", "minimum": 0 }
+          }
+        },
+        "quote_wall": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["quote_only_count", "quote_only_rate_pct", "quote_only_vendors"],
+          "properties": {
+            "quote_only_count": { "type": "integer", "minimum": 0 },
+            "quote_only_rate_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+            "quote_only_vendors": {
+              "type": "array",
+              "items": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "monthly_tax": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sample_size_usd_dual_billed",
+            "median_markup_pct",
+            "mean_markup_pct",
+            "median_annual_discount_pct",
+            "lowest_markup",
+            "highest_markup"
+          ],
+          "properties": {
+            "sample_size_usd_dual_billed": { "type": "integer", "minimum": 1 },
+            "median_markup_pct": { "type": "number", "minimum": 0 },
+            "mean_markup_pct": { "type": "number", "minimum": 0 },
+            "median_annual_discount_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+            "lowest_markup": { "$ref": "#/$defs/markupExtreme" },
+            "highest_markup": { "$ref": "#/$defs/markupExtreme" }
+          }
+        },
+        "unit_cost_spread": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sample_size_tools", "verified_email_spread_multiplier", "verified_email_monthly_usd", "direct_dial_monthly_usd"],
+          "properties": {
+            "sample_size_tools": { "type": "integer", "minimum": 1 },
+            "verified_email_spread_multiplier": { "type": "number", "minimum": 1 },
+            "verified_email_monthly_usd": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["min", "min_vendor", "second_lowest", "second_lowest_vendor", "max", "max_vendor"],
+              "properties": {
+                "min": { "type": "number", "minimum": 0 },
+                "min_vendor": { "type": "string", "minLength": 1 },
+                "second_lowest": { "type": "number", "minimum": 0 },
+                "second_lowest_vendor": { "type": "string", "minLength": 1 },
+                "max": { "type": "number", "minimum": 0 },
+                "max_vendor": { "type": "string", "minLength": 1 }
+              }
+            },
+            "direct_dial_monthly_usd": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "min",
+                "min_vendor",
+                "apollo_basic_8cr",
+                "lusha_starter_5cr",
+                "kaspr_starter",
+                "max_base_plan",
+                "max_base_plan_vendor"
+              ],
+              "properties": {
+                "min": { "type": "number", "minimum": 0 },
+                "min_vendor": { "type": "string", "minLength": 1 },
+                "apollo_basic_8cr": { "type": "number", "minimum": 0 },
+                "lusha_starter_5cr": { "type": "number", "minimum": 0 },
+                "kaspr_starter": { "type": "number", "minimum": 0 },
+                "max_base_plan": { "type": "number", "minimum": 0 },
+                "max_base_plan_vendor": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        },
+        "worked_outbound_stacks_annual_usd": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/workedStack" }
+        }
+      }
+    },
+    "categories": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/categorySummary" }
+    }
+  }
+}
