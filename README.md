@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Vendors Tracked](https://img.shields.io/badge/Vendors%20Tracked-73-0f766e.svg)](./data/vendors.json)
-[![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--12--26-2563eb.svg)](./data/summary.json)
+[![Last Verified](https://img.shields.io/badge/Last%20Verified-2027--01--01-2563eb.svg)](./data/summary.json)
 [![Validate Dataset](https://github.com/authorityfigures/b2b-sales-pricing-index/actions/workflows/validate.yml/badge.svg)](https://github.com/authorityfigures/b2b-sales-pricing-index/actions/workflows/validate.yml)
 
 **The open, machine-readable dataset of live-audited B2B sales, outbound, AI SDR, contact database, and GTM software pricing — maintained by [bravabase.ai](https://bravabase.ai/).**
@@ -14,15 +14,15 @@ Every price, credit weight, billing rule, and changelog entry in this repository
 
 ---
 
-## Headline Findings (73-Vendor Audit, Nov–Dec 2026)
+## Headline Findings (73-Vendor Audit, Nov 2026 – Jan 2027)
 
 | Metric | Verified Finding | Context |
 | :--- | :--- | :--- |
 | **Quote-Only Wall Rate** | **13.7%** (10 of 73 vendors) | Zero published dollar prices on Cognism, SalesIntel, Seamless.AI, Qualified, Outreach, 6sense, Bombora, Gong, Donna, and Dialpad. ZoomInfo exited quote-only in Dec 2026 (`GTM One Starter` from `$3K/yr`, `Pro` from `$10K/yr`, unlimited users). Highest in Buying Signals (**33.3%**) and Contact Databases (**21.4%**); **0.0%** in LinkedIn Outreach & Workflow tools. |
-| **Median "Monthly Tax"** | **+25.4%** markup *(mean +34.0%)* | Across 43 self-serve USD vendors publishing both monthly and annual entry rates (median annual discount **20.2%**). Ranges from **+7.4%** (Lavender) and **+10.8%** (Clay Launch) up to **+107.5%** (RocketReach US Essentials, `$69/mo` vs `$399/yr`). |
-| **Verified Email Cost Spread** | **24×** (`$0.025` – `$0.582`) | Across 13 live-verified contact tools on monthly entry plans: from **`$0.025`** (Hunter Starter) and **`$0.026`** (Apollo Basic) to **`$0.582`** (UpLead Essentials). Direct-dial phone lookups range from **`$0.05`** (Lead411 Spark) and **`$0.21`** (Apollo 8 cr) to **`$0.65`** (Kaspr Starter) and **`$1.98`** (bravabase base AI credits; **`$0.39`** on non-expiring top-ups). |
+| **Median "Monthly Tax"** | **+25.4%** markup *(mean +33.6%)* | Across 43 self-serve USD vendors publishing both monthly and annual entry rates (median annual discount **20.2%**). Ranges from **+7.4%** (Lavender) and **+10.8%** (Clay Launch) up to **+107.5%** (RocketReach US Essentials, `$69/mo` vs `$399/yr`). |
+| **Verified Email Cost Spread** | **24×** (`$0.025` – `$0.582`) | Across 13 live-verified contact tools on monthly entry plans: from **`$0.025`** (Hunter Starter) and **`$0.026`** (Apollo Basic) to **`$0.582`** (UpLead Essentials). Direct-dial phone lookups range from **`$0.05`** (Lead411 Spark) and **`$0.21`** (Apollo 8 cr) to **`$0.65`** (Kaspr Starter); bravabase moved to a unified Agent Actions pool on 1 Jan 2027 (`$99/mo` or `$1,069/yr` Solo 10K; `0` actions on repeat lookups). |
 | **Classic Multi-Tool Stack Cost** | **`$4,882` / `$15,162` / `$58,888`/yr** | Standard 4-tool stack (Apollo Basic + Clay Launch + HeyReach Growth + Instantly) + LinkedIn Sales Navigator Core for **1 / 5 / 25 reps** billed annually (**`$5,952` / `$19,343` / `$76,701`/yr** billed monthly). Upgrading to Apollo Pro + Clay Growth raises 5-rep annual spend to **`$20,310`/yr** and 25-rep to **`$71,236`/yr**. |
-| **Observed Pricing Shifts** | **39 verified events** | Logged across 24 daily price-watch snapshots (`2026-11-18` → `2026-12-26`), capturing Black Friday / Cyber Monday and holiday promo windows plus lasting shifts at Apollo, Clay (`$50` Flex), Evaboot, Expandi, Lindy, Meet Alfred (`$1,499/mo` Unlimited), Reply.io (`$210` Agency Core), Snov.io, Valley, ZoomInfo (`GTM One`), and La Growth Machine. See [`CHANGELOG.md`](./CHANGELOG.md). |
+| **Observed Pricing Shifts** | **49 verified events** | Logged across 28 daily price-watch snapshots (`2026-11-18` → `2026-12-31`), capturing Black Friday / Cyber Monday and holiday promo windows plus lasting shifts at Apollo, Apify, bravabase (`Agent Actions`), Clay (`$50` Flex), Evaboot, Expandi, Lindy, Lusha, Meet Alfred (`$1,499/mo` Unlimited), Reply.io (`$210` Agency Core), Snov.io, Valley, ZoomInfo (`GTM One`), and La Growth Machine. See [`CHANGELOG.md`](./CHANGELOG.md). |
 
 ---
 
@@ -32,7 +32,7 @@ Every price, credit weight, billing rule, and changelog entry in this repository
 | :--- | :--- | :--- |
 | [`data/vendors.json`](./data/vendors.json) | JSON | Structured array of all **73 audited vendors** (`name`, `category`, `pricing_url`, `last_checked`, `quote_only`, `has_free_plan_or_trial`, `summary_fact`, `extracted_monthly_usd`, `extracted_annual_monthly_usd`, `monthly_tax_pct`, `bravabase_analysis_url`). |
 | [`data/vendors.csv`](./data/vendors.csv) | RFC-4180 CSV | Exact row-for-row parity with `vendors.json`, ready for Excel, Google Sheets, DuckDB, and `pandas`. |
-| [`data/price-changes.json`](./data/price-changes.json) | JSON | Chronological log of **39 observed pricing shifts & promo events** across 24 daily snapshots (Nov–Dec 2026). |
+| [`data/price-changes.json`](./data/price-changes.json) | JSON | Chronological log of **49 observed pricing shifts & promo events** across 28 daily snapshots (`2026-11-18` → `2026-12-31`). |
 | [`data/summary.json`](./data/summary.json) | JSON | Verified headline aggregates, category medians, unit-cost spread, and worked 1/5/25-rep stack totals matching the [2026 Pricing Study](https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026). |
 
 ---
@@ -140,7 +140,7 @@ console.log(`Quote-only vendors (${quoteOnly.length}/${vendors.length}):`, quote
 | **AiSDR** | $1.50/person *(PAYG)* | — | — | No | 2026-11-20 | [Pricing](https://aisdr.com/pricing/) · [Deep Dive](https://bravabase.ai/compare/aisdr-review/) |
 | **Amplemarket** | — *(annual only)* | $600 | — | Yes | 2026-11-20 | [Pricing](https://www.amplemarket.com/pricing) · [Deep Dive](https://bravabase.ai/compare/amplemarket-review/) |
 | **Artisan** | $280 | $250 | +12.0% | Yes | 2026-12-02 | [Pricing](https://www.artisan.co/pricing) · [Deep Dive](https://bravabase.ai/compare/artisan-review/) |
-| **bravabase** | $99 | $79 | +25.3% | Yes | 2026-12-06 | [Pricing](https://bravabase.ai/pricing/) · [Deep Dive](https://bravabase.ai/compare/) |
+| **bravabase** | $99 | $89.08 | +11.1% | Yes | 2027-01-01 | [Pricing](https://bravabase.ai/pricing/) · [Deep Dive](https://bravabase.ai/compare/) |
 | **Gojiberry** | $99 | $79.20 | +25.0% | Yes | 2026-12-23 | [Pricing](https://gojiberry.ai/pricing) · [Deep Dive](https://bravabase.ai/compare/gojiberry-review/) |
 | **Qualified** | Quote-only | Quote-only | — | No | 2026-11-13 | [Pricing](https://www.qualified.com/pricing) |
 | **Valley** | $149 | — | — | No | 2026-12-20 | [Pricing](https://www.joinvalley.co/pricing) |

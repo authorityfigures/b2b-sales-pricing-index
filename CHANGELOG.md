@@ -1,18 +1,21 @@
-# Changelog — Observed B2B Sales Software Pricing Shifts (Nov–Dec 2026)
+# Changelog — Observed B2B Sales Software Pricing Shifts (Nov 2026 – Jan 2027)
 
-Every entry below records a verified pricing change, packaging restructure, or seasonal promotion window observed across live vendor pricing pages between **18 November and 26 December 2026**.
+Every entry below records a verified pricing change, packaging restructure, or seasonal promotion window observed across live vendor pricing pages between **18 November 2026 and 1 January 2027**.
 
-Machine-readable log: [`data/price-changes.json`](./data/price-changes.json) (39 observed snapshot events across 24 daily price-watch snapshots).  
+Machine-readable log: [`data/price-changes.json`](./data/price-changes.json) (49 observed snapshot events across 28 daily price-watch snapshots).  
 Live web tracker: [bravabase.ai/pricing-changes/](https://bravabase.ai/pricing-changes/)
 
 ---
 
-## Notable Structural & Packaging Changes (Nov–Dec 2026)
+## Notable Structural & Packaging Changes (Nov 2026 – Jan 2027)
 
 Beyond temporary Black Friday / Cyber Monday promotions, our live browser and snapshot audits documented lasting structural changes:
 
 | Date | Vendor | Structural Change Verified |
 | :--- | :--- | :--- |
+| **2027-01-01** | **bravabase** | Transitioned from legacy Option A (`$79/mo` annual, 300 leads / 500 AI credits) to unified **Agent Actions** pricing with `10%` annual discounts across both **Solo** (`$99/mo` or `$1,069/yr` for 10K; `$199` / `$2,149` for 20K; `$499` / `$5,389` for 50K) and **Team** (up to 25 teammates, `$249/mo` or `$2,689/yr` for 25K; `$499` / `$5,389` for 50K; `$999` / `$10,789` for 100K), plus a 7-day no-card trial with `10,000` Agent Actions and automatic pause at `100%`. |
+| **2026-12-31** | **Lusha** | Exposed full static SSR plan-price and add-on tables on [`lusha.com/pricing/`](https://www.lusha.com/pricing/) (base Starter/Pro/Premium plans unchanged; +200 credit packs `$22.50`/`$17.50` Pro and up to `$21.25`/up to `$16.25` Premium) plus MCP links. |
+| **2026-12-31** | **Apify** | Base plans unchanged (`$0/$19/$199/$999`); **Unblocker** pricing dropped `$1.50 -> $0.15/1K` units on Free/Starter (Scale `$1.25 -> $0.13`, Business `$1.00 -> $0.10`). |
 | **2026-12-26** | **Reply.io** | Ended year-one holiday promos `MERRY30` (`-30%`) and `MERRY20` (`-20%`); restored standard list pricing and returned **Agency Core** (`Starts from $210/mo`) to live [`reply.io/pricing/`](https://reply.io/pricing/). |
 | **2026-12-25** | **ZoomInfo** | Published **GTM One Pro** (`Starting at $10K per year`, Recommended) between **Starter** (`$3K/yr`, unlimited users) and custom Enterprise on [`zoominfo.com/pricing`](https://www.zoominfo.com/pricing). |
 | **2026-12-25** | **Meet Alfred** | Published **Unlimited** at **`$1,499/mo` billed annually** (`$17,988/yr`, previously quote-only) with unlimited seats, dedicated CSM, custom white label, and 10,000 Lead Finder results. |
@@ -26,14 +29,30 @@ Beyond temporary Black Friday / Cyber Monday promotions, our live browser and sn
 | **2026-12-03** | **La Growth Machine** | Removed the 3-identity cap on Basic, raised free teammates on Basic to 25 (matching Pro), and made active campaigns unlimited across all paid tiers. |
 | **2026-12-02** | **Reply.io** | Launched new **Agency Core** plan starting from `$210/mo` (multi-workspace, unlimited clients/users/mailboxes) alongside `$6/mo` mailbox add-ons. |
 | **2026-11-27** | **Apollo** | Moved the **Organization** tier from a published `$119/seat/mo` (3-seat minimum) to **Custom Pricing (Annual Only, Talk to Sales)**. |
-| **2026-11-27** | **bravabase** | Moved to per-sender pricing (`$99/mo` or `$79/mo` yearly for 1 LinkedIn sender + 3 BYO email mailboxes + unlimited free team seats + unlimited Discovery agents; extra senders `+$69/mo` or `+$59/mo` yearly; top-ups `$39 / 1,000` non-expiring credits). |
+| **2026-11-27** | **bravabase** | Moved to per-sender pricing (`$99/mo` or `$79/mo` yearly for 1 LinkedIn sender + 3 BYO email mailboxes + unlimited free team seats + unlimited Discovery agents; extra senders `+$69/mo` or `+$59/mo` yearly; top-ups `$39 / 1,000` non-expiring credits) *(superseded 1 Jan 2027 by Agent Actions)*. |
 | **2026-11-23** | **Expandi** | Replaced legacy Business/Agency plans with 5-tier per-account volume pricing: Solo (`$99/$79`), Studio 2–10 (`$89/$69`), Launch 11–24 (`$79/$59`), Growth 25–50 (`$69/$49`), Agency+ (50+, custom). |
 | **2026-11-23** | **Valley** | Discontinued legacy Starter, Plus, and Growth tiers plus the 7-day free trial; standardized on `$500/mo` first seat (`+$200/mo` per additional seat) with guided onboarding *(superseded 20 Dec by `$149/mo`)*. |
 | **2026-11-20** | **ZoomInfo** | Retired named Sales tiers (Professional / Copilot Advanced / Copilot Enterprise) on [`zoominfo.com/pricing`](https://www.zoominfo.com/pricing) in favor of custom use-case packages *(superseded 20 Dec by `GTM One`)*. |
 
 ---
 
-## Daily Snapshot Log (2026-11-19 to 2026-12-26)
+## Daily Snapshot Log (2026-11-19 to 2026-12-31)
+
+### 2026-12-31
+- **Lusha** ([pricing](https://www.lusha.com/pricing/)) — Added static SSR add-on pricing tokens (`$0`, `$22.5`, `$21.25`, `$17.5`, `$16.25` for +200 credit packs on Pro/Premium; base Starter/Pro/Premium rates unchanged).
+- **Fin** ([pricing](https://fin.ai/pricing)) — Early Stage calculator token toggled (`$65` -> `$30`; core `$0.99`/`$1.99` outcome pricing unchanged).
+- **Apify** ([pricing](https://apify.com/pricing)) — Restored standard `$2.3/$20/$200` tokens (`$1.5/$2.7/$23/$5M` removed); live check confirmed base tiers unchanged and Unblocker lowered to `$0.15/1K` units on Free/Starter.
+
+### 2026-12-30
+- **ZoomInfo** ([pricing](https://www.zoominfo.com/pricing)) — `$10K` token (`GTM One Pro`) returned alongside `$3K` (`Starter`).
+- **Fin** ([pricing](https://fin.ai/pricing)) — Early Stage calculator token toggled back (`$30` -> `$65`; core outcome pricing unchanged).
+- **Avoma** ([pricing](https://www.avoma.com/pricing)) — `$3`, `$120`, and `/seat` unit tokens dropped from static HTML while `$19/$29/$39/$35` core plan prices remained.
+- **Apify** ([pricing](https://apify.com/pricing)) — Snapshot captured temporary token rotation (`$2.7`, `$1.5`, `$23`, `$5M` added; `$2.3`, `$20`, `$200` absent) prior to Dec 31 stabilization.
+
+### 2026-12-29
+- **ZoomInfo** ([pricing](https://www.zoominfo.com/pricing)) — Temporary absence of `$10K` token in static snapshot while `$3K` stayed visible (restored Dec 30).
+- **Lusha** ([pricing](https://www.lusha.com/pricing/)) — Published full static SSR `"Plan prices"` volume matrix (`$92.40` through `$9,539.10` across seat/credit tiers, plus `per credit` and `per seat` unit labels); base entry pricing unchanged.
+- **Fin** ([pricing](https://fin.ai/pricing)) — Early Stage calculator token toggled (`$65` -> `$30`; core `$0.99`/`$1.99` outcome pricing unchanged).
 
 ### 2026-12-26
 - **Reply.io** ([pricing](https://reply.io/pricing/)) — Year-one holiday promos `MERRY30` (`-30%`) and `MERRY20` (`-20%`) ended (`$35/$63/$400` discounted rates removed); standard list pricing (`$49/$59` Email Volume, `$89/$99` Multichannel, `$500/$800` Jason AI SDR) restored and **Agency Core** (`from $210/mo`) returned to live `/pricing/`.
