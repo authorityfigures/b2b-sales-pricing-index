@@ -899,17 +899,19 @@ function buildSummaryFact(vendor) {
 function buildBravabaseEntry(bravabaseBlock) {
   const byId = Object.fromEntries(bravabaseBlock.facts.map((f) => [f.id, f.says]));
   const summary = [
-    byId['price-monthly'],
-    byId['price-yearly'],
-    byId['leads'],
-    byId['credits'],
+    byId['price-solo-monthly'],
+    byId['price-solo-yearly'],
+    byId['price-team-monthly'],
+    byId['price-team-yearly'],
+    byId['actions'],
+    byId['spend-safety'],
     byId['trial'],
-    byId['top-up'],
+    byId['mcp-tools'],
   ]
     .filter(Boolean)
     .join('; ');
   const monthly = 99;
-  const annual = 79;
+  const annual = Number((1069 / 12).toFixed(2)); // $89.08 ($1,069/yr Solo 10K, 10% off annual)
   const monthlyTaxPct = Number((((monthly - annual) / annual) * 100).toFixed(1));
   return {
     name: 'bravabase',

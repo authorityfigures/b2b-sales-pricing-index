@@ -125,12 +125,15 @@ test('CHANGELOG.md latest event parity detects stale top date or missing event',
   withTempRepo((dir) => {
     const changelogPath = path.join(dir, 'CHANGELOG.md');
     const raw = fs.readFileSync(changelogPath, 'utf8');
-    const withoutLatest = raw.replace(/### 2026-12-26\n- \*\*Reply\.io\*\*[^\n]+\n\n/, '');
+    const latestMatch = raw.match(/## Daily Snapshot Log[^\n]*\n\n(### (\d{4}-\d{2}-\d{2})\n(?:- \*\*([^\n*]+)\*\*[^\n]+\n)+\n?)/);
+    assert.ok(latestMatch, 'Expected a latest Daily Snapshot Log date section in CHANGELOG.md');
+    const [ , latestSection, latestDate, firstVendor ] = latestMatch;
+    const withoutLatest = raw.replace(latestSection, '');
     fs.writeFileSync(changelogPath, withoutLatest);
     const res = validateDataset(dir);
     assert.equal(res.ok, false);
     assert.ok(res.errors.some((e) => e.includes('CHANGELOG.md: latest Daily Snapshot Log date')));
-    assert.ok(res.errors.some((e) => e.includes('2026-12-26|Reply.io')));
+    assert.ok(res.errors.some((e) => e.includes(`${latestDate}|${firstVendor}`)));
   });
 });
 

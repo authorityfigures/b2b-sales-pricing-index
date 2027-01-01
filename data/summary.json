@@ -2,15 +2,15 @@
   "title": "2026 B2B Sales & GTM Software Pricing Open Dataset",
   "maintained_by": "bravabase.ai",
   "license": "CC-BY-4.0",
-  "updated_at": "2026-12-26",
+  "updated_at": "2027-01-01",
   "study_url": "https://bravabase.ai/blog/b2b-sales-software-pricing-study-2026",
   "interactive_index_url": "https://bravabase.ai/tools/sales-tool-pricing-index/",
   "stack_calculator_url": "https://bravabase.ai/tools/outbound-stack-cost-calculator/",
   "audit_window": {
     "start": "2026-11-12",
-    "end": "2026-12-26",
-    "daily_snapshots_analyzed": 24,
-    "observed_price_change_events": 39
+    "end": "2027-01-01",
+    "daily_snapshots_analyzed": 28,
+    "observed_price_change_events": 49
   },
   "headline_metrics": {
     "vendors_tracked": 73,
@@ -38,7 +38,7 @@
     "monthly_tax": {
       "sample_size_usd_dual_billed": 43,
       "median_markup_pct": 25.4,
-      "mean_markup_pct": 34,
+      "mean_markup_pct": 33.6,
       "median_annual_discount_pct": 20.2,
       "lowest_markup": {
         "vendor": "Lavender",
@@ -140,7 +140,7 @@
       "quote_only_pct": 12.5,
       "usd_priced_count": 6,
       "median_lowest_entry_usd": 199.5,
-      "min_entry_usd": 79,
+      "min_entry_usd": 79.2,
       "max_entry_usd": 3000
     },
     "Cold Email & Sales Engagement": {
